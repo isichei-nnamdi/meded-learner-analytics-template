@@ -1,0 +1,1346 @@
+response_id,course_code,academic_year,submitted_at,q1_objectives_clear,q2_feedback_timely,q3_workload_manageable,q4_teaching_effective,q5_learning_environment_culturally_safe,overall_rating,comments
+R00001,MED101,2022-23,2023-04-25,Agree,Strongly agree,Agree,Agree,Agree,5,
+R00002,MED101,2022-23,2023-05-03,4,5,Neutral,Agree,Strongly agree,5,
+R00003,MED101,2022-23,2023-05-08,Strongly agree,Agree,3,Strongly agree,Neutral,3,
+R00004,MED101,2022-23,2023-05-02,3,Agree,Disagree,Strongly agree,Strongly agree,4,Felt burnt out by the end of the rotation.
+R00005,MED101,2022-23,2023-04-29,Agree,5,Neutral,Strongly agree,Agree,5,Lecturers were engaging and well prepared.
+R00006,MED101,2022-23,2023-05-07,Agree,Agree,Agree,N/A,Agree,4,"Excellent teaching, best course so far."
+R00007,MED101,2022-23,2023-05-14,Neutral,4,N/A,Agree,Agree,4,
+R00008,MED101,2022-23,2023-04-27,Agree,3,Neutral,Neutral,Agree,5,
+R00009,MED101,2022-23,2023-04-26,Strongly agree,5,Agree,Neutral,Agree,3,
+R00010,MED101,2022-23,2023-04-28,Neutral,N/A,Agree,Strongly agree,Strongly agree,5,
+R00011,MED101,2022-23,2023-05-03,Agree,Neutral,Neutral,4,Neutral,2,Lecturers were engaging and well prepared.
+R00012,MED101,2022-23,2023-04-27,Strongly agree,3,Neutral,Agree,5,5,Lecturers were engaging and well prepared.
+R00013,MED101,2022-23,2023-05-14,Disagree,4,Strongly disagree,Strongly agree,3,4,
+R00014,MED101,2022-23,2023-04-29,4,Agree,Neutral,3,Agree,2,Some lectures were rushed and hard to follow.
+R00015,MED101,2022-23,2023-05-10,Strongly agree,2,Agree,3,Agree,5,The workload in this block was overwhelming.
+R00016,MED101,2022-23,2023-05-08,Agree,5,Agree,Strongly agree,Agree,2,Workload felt balanced this year.
+R00017,MED101,2022-23,2023-04-28,Agree,3,Disagree,N/A,Strongly agree,5,
+R00018,MED101,2022-23,2023-05-07,Agree,4,Neutral,Agree,Neutral,3,Workload felt balanced this year.
+R00019,MED101,2022-23,2023-05-11,Neutral,Agree,Agree,Strongly agree,Agree,5,
+R00020,MED101,2022-23,2023-05-07,Neutral,Strongly agree,Agree,4,Strongly agree,4,
+R00021,MED101,2022-23,2023-05-04,3,4,Agree,4,Agree,4,Some lectures were rushed and hard to follow.
+R00022,MED101,2022-23,2023-04-25,Strongly agree,Agree,Neutral,Strongly agree,N/A,5,Some lectures were rushed and hard to follow.
+R00023,MED101,2022-23,2023-05-10,Strongly agree,Agree,4,4,Strongly agree,4,Heavy reading load on top of clinical shifts.
+R00024,MED101,2022-23,2023-04-28,Neutral,4,3,4,Neutral,4,
+R00025,MED101,2022-23,2023-05-11,Strongly agree,Strongly agree,Neutral,Strongly agree,Strongly agree,4,
+R00026,MED101,2022-23,2023-05-06,3,Neutral,Strongly agree,Strongly agree,Agree,4,The workload in this block was overwhelming.
+R00027,MED101,2022-23,2023-05-04,Neutral,Neutral,Neutral,Agree,Strongly agree,5,We waited over four weeks for marks and comments.
+R00028,MED101,2022-23,2023-05-06,Strongly agree,Neutral,Agree,Agree,Strongly agree,5,Workload felt balanced this year.
+R00029,MED101,2022-23,2023-05-10,Agree,Strongly agree,Agree,Agree,3,5,Lecturers were engaging and well prepared.
+R00030,MED101,2022-23,2023-05-04,Neutral,Agree,Agree,Agree,Agree,5,Elders' teachings made this the most meaningful course.
+R00031,MED101,2022-23,2023-04-25,Agree,5,Agree,5,Agree,5,Workload felt balanced this year.
+R00032,MED101,2022-23,2023-04-30,Neutral,Neutral,Neutral,Agree,Neutral,4,Workload felt balanced this year.
+R00033,MED101,2022-23,2023-05-03,Agree,Neutral,Neutral,4,Strongly agree,4,
+R00034,MED101,2022-23,2023-05-05,N/A,Agree,2,5,Agree,3,Some lectures were rushed and hard to follow.
+R00035,MED101,2022-23,2023-05-08,N/A,4,Disagree,Neutral,3,5,
+R00036,MED101,2022-23,2023-04-26,5,4,Strongly agree,Agree,Agree,2,
+R00037,MED101,2022-23,2023-05-09,4,Strongly agree,Strongly agree,Agree,Neutral,5,
+R00038,MED101,2022-23,2023-05-13,Strongly agree,Neutral,Strongly agree,3,2,5,Heavy reading load on top of clinical shifts.
+R00039,MED101,2022-23,2023-05-08,Agree,Strongly agree,Strongly agree,Strongly agree,N/A,4,Would value more community-led sessions.
+R00040,MED101,2022-23,2023-04-25,4,Strongly agree,Strongly agree,Agree,4,4,Simulation sessions built my confidence.
+R00041,MED101,2022-23,2023-04-27,Strongly agree,3,Neutral,Neutral,Neutral,3,Scheduling was clear and organised.
+R00042,MED101,2022-23,2023-05-08,Strongly agree,Strongly agree,Neutral,Strongly agree,Agree,4,
+R00043,MED101,2022-23,2023-05-08,4,Strongly agree,3,Strongly agree,Agree,4,Heavy reading load on top of clinical shifts.
+R00044,MED101,2022-23,2023-05-03,Agree,Strongly agree,Agree,5,Agree,3,Lecturers were engaging and well prepared.
+R00045,MED101,2022-23,2023-05-14,Strongly agree,Strongly agree,3,Strongly agree,Strongly agree,5,Workload felt balanced this year.
+R00046,MED101,2022-23,2023-05-12,Agree,Strongly agree,4,Neutral,Agree,3,"Excellent teaching, best course so far."
+R00047,MED101,2022-23,2023-05-14,Neutral,Strongly agree,Strongly agree,Strongly agree,Disagree,2,
+R00048,MED101,2022-23,2023-04-26,Agree,Disagree,Agree,Agree,Strongly agree,4,
+R00049,MED101,2022-23,2023-04-27,Agree,Neutral,Neutral,Agree,N/A,3,
+R00050,MED101,2022-23,2023-05-03,4,Strongly agree,Neutral,Strongly agree,Neutral,4,
+R00051,MED101,2022-23,2023-05-04,Neutral,Agree,Strongly agree,5,Neutral,4,
+R00052,MED101,2022-23,2023-05-10,N/A,Agree,Neutral,Agree,Agree,4,Heavy reading load on top of clinical shifts.
+R00053,MED101,2022-23,2023-05-02,Agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,Scheduling was clear and organised.
+R00054,MED101,2022-23,2023-05-11,Neutral,Neutral,Strongly agree,Neutral,5,3,
+R00055,MED101,2022-23,2023-04-26,Strongly agree,Agree,2,Disagree,Agree,3,Lecturers were engaging and well prepared.
+R00056,MED101,2022-23,2023-05-03,3,Neutral,Agree,4,Agree,4,Too much content for the time available.
+R00057,MED101,2022-23,2023-04-28,Agree,Strongly agree,Neutral,Agree,Agree,5,Workload felt balanced this year.
+R00058,MED101,2022-23,2023-04-30,4,Strongly agree,Neutral,Strongly agree,Neutral,4,Some lectures were rushed and hard to follow.
+R00059,MED101,2022-23,2023-05-03,Agree,2,Agree,Neutral,Neutral,5,We waited over four weeks for marks and comments.
+R00060,MED101,2022-23,2023-04-29,Strongly agree,Neutral,Disagree,Agree,Agree,5,Some lectures were rushed and hard to follow.
+R00061,MED101,2022-23,2023-04-28,Agree,Agree,4,Neutral,Agree,5,
+R00062,MED101,2022-23,2023-05-05,Agree,Strongly agree,N/A,3,Strongly agree,4,Heavy reading load on top of clinical shifts.
+R00063,MED101,2022-23,2023-05-07,Agree,Agree,Strongly agree,Strongly agree,Neutral,4,Too much content for the time available.
+R00064,MED101,2022-23,2023-05-04,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,4,Small-group tutors explained difficult concepts clearly.
+R00065,MED101,2022-23,2023-04-26,Strongly agree,Strongly agree,N/A,Strongly agree,5,3,
+R00066,MED101,2022-23,2023-05-10,Strongly agree,Neutral,Agree,Neutral,Strongly agree,5,
+R00067,MED101,2022-23,2023-05-11,Agree,Strongly agree,Agree,Agree,Neutral,3,We waited over four weeks for marks and comments.
+R00068,MED101,2022-23,2023-05-02,5,3,3,Agree,Strongly agree,4,
+R00069,MED101,2022-23,2023-04-25,Strongly agree,Agree,4,Agree,Strongly agree,4,
+R00070,MED101,2022-23,2023-05-14,Agree,N/A,5,Agree,Agree,4,Workload felt balanced this year.
+R00071,MED101,2022-23,2023-05-01,Agree,Agree,5,Strongly agree,Strongly agree,5,
+R00072,MED101,2023-24,2024-05-05,Neutral,Agree,Neutral,Strongly agree,Neutral,4,
+R00073,MED101,2023-24,2024-05-01,Agree,Agree,Agree,N/A,Disagree,5,
+R00074,MED101,2023-24,2024-05-07,Neutral,Neutral,Neutral,N/A,Agree,4,
+R00075,MED101,2023-24,2024-04-25,Strongly agree,Agree,N/A,Strongly agree,Strongly agree,4,Heavy reading load on top of clinical shifts.
+R00076,MED101,2023-24,2024-05-06,Agree,Agree,Neutral,Strongly agree,Agree,4,
+R00077,MED101,2023-24,2024-05-14,Agree,3,Agree,Strongly agree,Agree,5,
+R00078,MED101,2023-24,2024-05-14,Agree,Disagree,Neutral,Strongly agree,Neutral,4,
+R00079,MED101,2023-24,2024-05-11,Agree,Strongly agree,4,Agree,Strongly agree,5,The workload in this block was overwhelming.
+R00080,MED101,2023-24,2024-04-30,Agree,Agree,Neutral,Agree,Agree,5,Some lectures were rushed and hard to follow.
+R00081,MED101,2023-24,2024-05-06,Strongly agree,4,Neutral,Agree,Agree,4,
+R00082,MED101,2023-24,2024-04-27,4,Strongly agree,Agree,N/A,Agree,5,Workload felt balanced this year.
+R00083,MED101,2023-24,2024-05-14,5,Agree,Agree,4,Strongly agree,3,
+R00084,MED101,2023-24,2024-05-06,Strongly agree,Neutral,3,N/A,Disagree,4,Heavy reading load on top of clinical shifts.
+R00085,MED101,2023-24,2024-04-28,Strongly agree,Neutral,Agree,N/A,Strongly agree,4,
+R00086,MED101,2023-24,2024-05-05,Agree,N/A,Agree,4,Agree,5,Workload felt balanced this year.
+R00087,MED101,2023-24,2024-04-25,4,Agree,Neutral,Agree,5,3,"Excellent teaching, best course so far."
+R00088,MED101,2023-24,2024-05-04,Neutral,Neutral,Agree,Neutral,4,3,Heavy reading load on top of clinical shifts.
+R00089,MED101,2023-24,2024-04-26,Neutral,N/A,Strongly agree,Strongly agree,Agree,3,
+R00090,MED101,2023-24,2024-05-02,Neutral,Strongly agree,3,4,Strongly agree,5,The workload in this block was overwhelming.
+R00091,MED101,2023-24,2024-04-25,Agree,4,Neutral,Agree,4,5,
+R00092,MED101,2023-24,2024-04-27,Disagree,Agree,Strongly agree,Strongly agree,Agree,3,
+R00093,MED101,2023-24,2024-05-06,Strongly agree,Strongly agree,Neutral,Strongly agree,Agree,4,The workload in this block was overwhelming.
+R00094,MED101,2023-24,2024-05-11,Agree,3,N/A,Strongly agree,Agree,5,
+R00095,MED101,2023-24,2024-04-29,Strongly agree,Agree,Neutral,Agree,5,4,
+R00096,MED101,2023-24,2024-05-04,Agree,4,Strongly agree,Strongly agree,Neutral,3,
+R00097,MED101,2023-24,2024-04-27,Strongly agree,Neutral,Agree,Agree,N/A,4,Small-group tutors explained difficult concepts clearly.
+R00098,MED101,2023-24,2024-05-12,Strongly agree,Agree,Neutral,Strongly agree,Strongly agree,5,
+R00099,MED101,2023-24,2024-04-30,Strongly agree,4,Strongly agree,Strongly agree,Disagree,4,Some lectures were rushed and hard to follow.
+R00100,MED101,2023-24,2024-05-13,5,Agree,Agree,Strongly agree,Strongly agree,5,
+R00101,MED101,2023-24,2024-05-09,Agree,4,Disagree,Strongly agree,4,4,Workload felt balanced this year.
+R00102,MED101,2023-24,2024-05-08,Agree,4,Neutral,Agree,Agree,4,Not enough patient contact on some rotations.
+R00103,MED101,2023-24,2024-05-03,Disagree,Disagree,Agree,Strongly agree,5,5,"Excellent teaching, best course so far."
+R00104,MED101,2023-24,2024-05-14,Disagree,5,5,Agree,5,4,Some lectures were rushed and hard to follow.
+R00105,MED101,2023-24,2024-05-11,5,N/A,4,Neutral,Agree,3,Small-group tutors explained difficult concepts clearly.
+R00106,MED101,2023-24,2024-05-11,Agree,Strongly agree,Neutral,Strongly agree,Agree,4,
+R00107,MED101,2023-24,2024-05-01,Agree,Neutral,Agree,Neutral,Agree,5,
+R00108,MED101,2023-24,2024-05-07,Neutral,4,Neutral,Disagree,4,5,
+R00109,MED101,2023-24,2024-05-14,Strongly agree,Agree,Strongly agree,4,4,4,Heavy reading load on top of clinical shifts.
+R00110,MED101,2023-24,2024-04-26,Agree,Neutral,Neutral,Strongly agree,Strongly agree,5,The workload in this block was overwhelming.
+R00111,MED101,2023-24,2024-05-03,Agree,Agree,Agree,Strongly agree,Agree,3,
+R00112,MED101,2023-24,2024-04-25,Agree,Neutral,Strongly agree,Neutral,Agree,5,
+R00113,MED101,2023-24,2024-05-06,Strongly agree,Agree,Agree,4,Strongly agree,5,
+R00114,MED101,2023-24,2024-04-30,Strongly agree,Strongly agree,Agree,Agree,4,4,"Excellent teaching, best course so far."
+R00115,MED101,2023-24,2024-05-01,Neutral,4,3,Agree,N/A,5,
+R00116,MED101,2023-24,2024-05-06,Strongly agree,Agree,Agree,Agree,4,3,
+R00117,MED101,2023-24,2024-04-26,Strongly agree,Agree,Neutral,5,Neutral,3,
+R00118,MED101,2023-24,2024-05-04,Neutral,Neutral,Agree,5,Agree,4,
+R00119,MED101,2023-24,2024-04-28,Agree,Strongly agree,Agree,Agree,Agree,5,
+R00120,MED101,2023-24,2024-05-11,4,Strongly agree,Agree,Strongly agree,Strongly agree,5,
+R00121,MED101,2023-24,2024-04-27,Agree,3,Neutral,Neutral,4,5,
+R00122,MED101,2023-24,2024-05-08,Agree,2,3,3,Agree,3,Exam feedback arrived too late to help before the next block.
+R00123,MED101,2023-24,2024-05-02,Neutral,Agree,4,Agree,3,4,
+R00124,MED101,2023-24,2024-04-25,Agree,N/A,Neutral,4,Agree,4,Heavy reading load on top of clinical shifts.
+R00125,MED101,2023-24,2024-04-25,Strongly agree,Neutral,4,1,Agree,4,Workload felt balanced this year.
+R00126,MED101,2023-24,2024-04-30,Agree,Strongly agree,Disagree,Agree,Neutral,3,
+R00127,MED101,2023-24,2024-04-26,Neutral,4,Agree,4,Agree,5,"Excellent teaching, best course so far."
+R00128,MED101,2023-24,2024-04-28,N/A,3,Disagree,Agree,Strongly agree,4,Feedback on practice questions was really useful.
+R00129,MED101,2023-24,2024-05-10,Neutral,Agree,Disagree,Neutral,Agree,4,
+R00130,MED101,2023-24,2024-05-03,Neutral,Agree,Disagree,Strongly agree,N/A,4,
+R00131,MED101,2023-24,2024-05-08,Agree,Strongly agree,Agree,Strongly agree,Neutral,5,Great preceptors who let us practise skills.
+R00132,MED101,2023-24,2024-05-10,Strongly agree,Strongly agree,Agree,Neutral,Agree,5,Would like more detailed feedback on why answers were wrong.
+R00133,MED101,2023-24,2024-05-04,Agree,Agree,N/A,4,Neutral,4,Workload felt balanced this year.
+R00134,MED101,2023-24,2024-05-08,5,Agree,4,Agree,Agree,4,The workload in this block was overwhelming.
+R00135,MED101,2023-24,2024-04-29,Agree,Neutral,Agree,4,Agree,3,Heavy reading load on top of clinical shifts.
+R00136,MED101,2023-24,2024-05-14,5,4,Agree,Strongly agree,Agree,4,
+R00137,MED101,2023-24,2024-05-08,Agree,Neutral,3,Strongly agree,Strongly agree,3,Small-group tutors explained difficult concepts clearly.
+R00138,MED101,2023-24,2024-05-09,4,3,Neutral,Agree,Agree,3,The workload in this block was overwhelming.
+R00139,MED101,2023-24,2024-04-26,Agree,4,Agree,Strongly agree,Agree,5,Heavy reading load on top of clinical shifts.
+R00140,MED101,2023-24,2024-05-08,Neutral,Strongly agree,Strongly agree,Agree,4,5,"Excellent teaching, best course so far."
+R00141,MED101,2023-24,2024-04-28,Strongly agree,Agree,N/A,Strongly agree,Strongly agree,5,The workload in this block was overwhelming.
+R00142,MED101,2023-24,2024-04-29,Agree,Agree,Agree,Strongly agree,Neutral,4,
+R00143,MED101,2023-24,2024-05-03,Strongly agree,4,4,Agree,Agree,4,Heavy reading load on top of clinical shifts.
+R00144,MED101,2023-24,2024-04-25,Neutral,Neutral,Disagree,Agree,Neutral,4,
+R00145,MED101,2023-24,2024-04-30,Agree,5,Neutral,Agree,Strongly agree,3,The workload in this block was overwhelming.
+R00146,MED101,2023-24,2024-05-14,Agree,4,Agree,Neutral,Agree,4,
+R00147,MED101,2023-24,2024-05-07,4,Strongly agree,3,4,Neutral,3,Heavy reading load on top of clinical shifts.
+R00148,MED101,2023-24,2024-04-27,Neutral,Neutral,Neutral,Agree,4,5,Too much content for the time available.
+R00149,MED101,2023-24,2024-05-07,Agree,Agree,Agree,Strongly agree,Agree,3,
+R00150,MED101,2023-24,2024-04-26,Strongly agree,Neutral,Agree,5,Neutral,5,Lecturers were engaging and well prepared.
+R00151,MED101,2023-24,2024-04-29,Strongly agree,Neutral,Neutral,Strongly agree,Strongly agree,5,
+R00152,MED101,2023-24,2024-04-28,Strongly agree,Neutral,Strongly agree,Neutral,Agree,3,
+R00153,MED101,2023-24,2024-04-30,N/A,Agree,Neutral,Strongly agree,4,4,Lecturers were engaging and well prepared.
+R00154,MED101,2024-25,2025-05-08,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Disagree,5,
+R00155,MED101,2024-25,2025-05-07,Strongly agree,Agree,N/A,Neutral,Agree,4,Exam schedule clashed with rotation shifts.
+R00156,MED101,2024-25,2025-05-06,Strongly agree,4,Neutral,Strongly agree,Agree,3,
+R00157,MED101,2024-25,2025-05-06,Agree,5,Neutral,5,Agree,5,
+R00158,MED101,2024-25,2025-05-10,Agree,Neutral,Neutral,Strongly agree,Agree,3,Workload felt balanced this year.
+R00159,MED101,2024-25,2025-05-04,Agree,Agree,Strongly agree,Agree,4,4,
+R00160,MED101,2024-25,2025-05-04,4,Neutral,Disagree,Strongly agree,3,5,Heavy reading load on top of clinical shifts.
+R00161,MED101,2024-25,2025-04-30,Agree,Disagree,Strongly agree,Strongly agree,Agree,5,Too much content for the time available.
+R00162,MED101,2024-25,2025-05-13,5,Strongly agree,4,Agree,Agree,5,
+R00163,MED101,2024-25,2025-04-29,4,Agree,Agree,Agree,Strongly agree,4,The workload in this block was overwhelming.
+R00164,MED101,2024-25,2025-05-03,4,Strongly agree,Agree,Strongly agree,4,5,The workload in this block was overwhelming.
+R00165,MED101,2024-25,2025-05-12,Disagree,Strongly agree,Neutral,4,Agree,4,Lecturers were engaging and well prepared.
+R00166,MED101,2024-25,2025-05-14,Neutral,N/A,Agree,Strongly agree,N/A,4,
+R00167,MED101,2024-25,2025-05-14,Neutral,Disagree,Neutral,Agree,Strongly agree,3,
+R00168,MED101,2024-25,2025-05-04,Strongly agree,Agree,2,Strongly agree,Neutral,5,Workload felt balanced this year.
+R00169,MED101,2024-25,2025-05-07,4,N/A,Agree,Neutral,Agree,3,
+R00170,MED101,2024-25,2025-05-08,Agree,Agree,3,Agree,Neutral,3,
+R00171,MED101,2024-25,2025-05-07,4,Strongly agree,4,Agree,Agree,3,Heavy reading load on top of clinical shifts.
+R00172,MED101,2024-25,2025-05-01,Neutral,Disagree,Agree,Strongly agree,5,3,The workload in this block was overwhelming.
+R00173,MED101,2024-25,2025-05-09,5,Neutral,2,Strongly agree,Strongly agree,5,
+R00174,MED101,2024-25,2025-05-08,Agree,Strongly agree,Agree,Agree,Agree,5,Exam schedule clashed with rotation shifts.
+R00175,MED101,2024-25,2025-05-05,Neutral,Neutral,Strongly agree,Strongly agree,4,5,"Excellent teaching, best course so far."
+R00176,MED101,2024-25,2025-05-12,Agree,4,Strongly agree,5,Strongly agree,5,
+R00177,MED101,2024-25,2025-04-29,Agree,Agree,Neutral,Agree,4,5,
+R00178,MED101,2024-25,2025-05-13,Strongly agree,Strongly agree,5,Strongly agree,Agree,3,Some lectures were rushed and hard to follow.
+R00179,MED101,2024-25,2025-05-14,Neutral,Strongly agree,Neutral,Strongly agree,Agree,4,Exam feedback arrived too late to help before the next block.
+R00180,MED101,2024-25,2025-04-25,5,Disagree,Agree,Neutral,Agree,3,
+R00181,MED101,2024-25,2025-05-12,Agree,Agree,Agree,Strongly agree,Agree,4,
+R00182,MED101,2024-25,2025-04-27,3,Agree,Agree,Strongly agree,Agree,5,
+R00183,MED101,2024-25,2025-05-14,Agree,Strongly agree,Strongly agree,Strongly agree,3,3,Small-group tutors explained difficult concepts clearly.
+R00184,MED101,2024-25,2025-05-10,Strongly agree,Disagree,Neutral,Agree,Neutral,4,
+R00185,MED101,2024-25,2025-05-08,Neutral,Strongly agree,Neutral,Agree,Agree,3,Too much content for the time available.
+R00186,MED101,2024-25,2025-05-09,Neutral,Neutral,Agree,Strongly agree,5,3,Timetable changes were announced at short notice.
+R00187,MED101,2024-25,2025-05-08,Strongly agree,Strongly agree,N/A,Strongly agree,Strongly agree,4,
+R00188,MED101,2024-25,2025-05-08,Neutral,Strongly agree,Neutral,Strongly agree,Disagree,4,Too much content for the time available.
+R00189,MED101,2024-25,2025-04-27,N/A,Neutral,Agree,4,4,4,
+R00190,MED101,2024-25,2025-05-03,Strongly agree,Agree,4,Strongly agree,Agree,4,
+R00191,MED101,2024-25,2025-05-10,Agree,Agree,Strongly agree,Strongly agree,Agree,5,Lecturers were engaging and well prepared.
+R00192,MED101,2024-25,2025-05-13,Strongly agree,Strongly agree,Strongly agree,5,Agree,5,Small-group tutors explained difficult concepts clearly.
+R00193,MED101,2024-25,2025-04-30,Agree,Neutral,Neutral,Neutral,Neutral,5,Workload felt balanced this year.
+R00194,MED101,2024-25,2025-04-26,Agree,3,Neutral,Agree,Neutral,3,The workload in this block was overwhelming.
+R00195,MED101,2024-25,2025-05-13,Agree,Agree,4,Neutral,Agree,3,
+R00196,MED101,2024-25,2025-04-27,Strongly agree,Agree,Neutral,Agree,5,3,
+R00197,MED101,2024-25,2025-04-26,5,Agree,Agree,Strongly agree,Neutral,5,We waited over four weeks for marks and comments.
+R00198,MED101,2024-25,2025-05-09,Agree,N/A,5,Strongly agree,Agree,5,
+R00199,MED101,2024-25,2025-05-08,Agree,Neutral,Strongly agree,Strongly agree,3,4,"Excellent teaching, best course so far."
+R00200,MED101,2024-25,2025-05-08,Agree,Neutral,Agree,Agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00201,MED101,2024-25,2025-04-28,Strongly agree,Strongly agree,5,Neutral,Strongly agree,4,The workload in this block was overwhelming.
+R00202,MED101,2024-25,2025-05-05,Strongly agree,Agree,Neutral,Agree,5,5,
+R00203,MED101,2024-25,2025-05-11,Agree,Agree,Neutral,Agree,4,5,
+R00204,MED101,2024-25,2025-05-13,Disagree,Neutral,4,Strongly agree,5,5,Heavy reading load on top of clinical shifts.
+R00205,MED101,2024-25,2025-04-26,Agree,Agree,Agree,Agree,4,5,Too much content for the time available.
+R00206,MED101,2024-25,2025-05-06,Strongly agree,Neutral,2,Agree,Neutral,5,
+R00207,MED101,2024-25,2025-05-07,Agree,Strongly agree,Agree,Strongly agree,Neutral,5,Lecturers were engaging and well prepared.
+R00208,MED101,2024-25,2025-05-05,3,Agree,3,4,4,4,
+R00209,MED101,2024-25,2025-04-30,5,Agree,Agree,Neutral,N/A,3,
+R00210,MED101,2024-25,2025-05-03,Neutral,Strongly agree,Agree,Agree,Agree,4,
+R00211,MED101,2024-25,2025-04-28,4,Neutral,Agree,Agree,5,3,
+R00212,MED101,2024-25,2025-05-13,N/A,Agree,Neutral,Neutral,Agree,4,
+R00213,MED101,2024-25,2025-05-03,Agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,5,I learned a lot about cultural safety and humility.
+R00214,MED101,2024-25,2025-05-03,Neutral,Strongly agree,Agree,Agree,Agree,3,
+R00215,MED101,2024-25,2025-05-09,Neutral,4,4,Agree,Neutral,4,Some lectures were rushed and hard to follow.
+R00216,MED101,2024-25,2025-05-06,4,Strongly agree,Neutral,Strongly agree,Strongly agree,3,Heavy reading load on top of clinical shifts.
+R00217,MED101,2024-25,2025-05-14,Agree,Agree,Agree,Agree,Strongly agree,4,
+R00218,MED101,2024-25,2025-05-08,3,Agree,N/A,5,Neutral,4,Workload felt balanced this year.
+R00219,MED101,2024-25,2025-05-07,Strongly agree,Agree,Strongly agree,Agree,Agree,4,
+R00220,MED101,2024-25,2025-05-08,Agree,Strongly agree,Agree,Strongly agree,Agree,4,Some lectures were rushed and hard to follow.
+R00221,MED101,2024-25,2025-05-04,Neutral,N/A,Neutral,5,Agree,4,
+R00222,MED101,2024-25,2025-05-07,Agree,Strongly agree,Neutral,Strongly agree,Neutral,4,
+R00223,MED101,2024-25,2025-05-03,N/A,Agree,Neutral,Agree,3,4,
+R00224,MED101,2024-25,2025-04-25,Neutral,3,Neutral,Strongly agree,3,3,
+R00225,MED101,2024-25,2025-05-14,Agree,Agree,Neutral,Agree,Agree,4,
+R00226,MED101,2024-25,2025-05-07,5,Neutral,Agree,Agree,Agree,4,Some lectures were rushed and hard to follow.
+R00227,MED101,2024-25,2025-04-30,Agree,5,Strongly agree,Strongly agree,5,5,Too much content for the time available.
+R00228,MED101,2024-25,2025-05-12,Strongly agree,Strongly agree,Agree,Strongly agree,4,4,Workload felt balanced this year.
+R00229,MED101,2024-25,2025-04-28,Neutral,Neutral,Strongly agree,5,Neutral,3,
+R00230,MED101,2024-25,2025-05-03,Agree,Neutral,Agree,Agree,Agree,4,
+R00231,MED101,2024-25,2025-05-02,Agree,Agree,Strongly agree,Strongly agree,Neutral,5,Heavy reading load on top of clinical shifts.
+R00232,MED101,2024-25,2025-05-13,4,Agree,5,Agree,Neutral,5,
+R00233,MED101,2024-25,2025-04-28,Neutral,5,Agree,Neutral,Agree,4,Workload felt balanced this year.
+R00234,MED101,2024-25,2025-04-27,N/A,Disagree,Agree,Strongly agree,Neutral,1,
+R00235,MED101,2024-25,2025-04-26,5,4,3,Agree,Agree,4,
+R00236,MED101,2024-25,2025-05-13,Strongly agree,4,4,Strongly agree,5,4,Long hours affected my wellbeing and sleep.
+R00237,MED101,2024-25,2025-05-13,Strongly agree,Neutral,Neutral,5,Agree,5,The workload in this block was overwhelming.
+R00238,MED101,2024-25,2025-04-30,N/A,Agree,Agree,Agree,Strongly agree,4,
+R00239,MED101,2024-25,2025-05-14,Strongly agree,Agree,Neutral,5,Neutral,3,
+R00240,MED101,2024-25,2025-05-11,Strongly agree,3,Neutral,Agree,Neutral,4,
+R00241,MED111,2022-23,2023-04-29,4,Neutral,Agree,Disagree,Strongly agree,5,
+R00242,MED111,2022-23,2023-04-26,Strongly agree,Agree,Agree,Strongly agree,4,4,
+R00243,MED111,2022-23,2023-05-01,3,Agree,Agree,Agree,Agree,3,Great preceptors who let us practise skills.
+R00244,MED111,2022-23,2023-05-12,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,5,
+R00245,MED111,2022-23,2023-04-30,Strongly agree,N/A,Neutral,Strongly agree,Strongly agree,5,
+R00246,MED111,2022-23,2023-04-28,Strongly agree,5,Agree,5,Neutral,3,
+R00247,MED111,2022-23,2023-05-11,Agree,Disagree,4,5,Agree,5,
+R00248,MED111,2022-23,2023-04-26,Strongly agree,Strongly agree,Strongly agree,Agree,Strongly agree,4,Simulation sessions built my confidence.
+R00249,MED111,2022-23,2023-05-12,Agree,Strongly agree,Agree,Agree,N/A,5,
+R00250,MED111,2022-23,2023-05-13,4,N/A,Strongly agree,Agree,Strongly agree,4,Simulation sessions built my confidence.
+R00251,MED111,2022-23,2023-04-27,Agree,4,Strongly agree,Strongly agree,Agree,5,
+R00252,MED111,2022-23,2023-05-11,Strongly agree,5,Agree,Disagree,Strongly agree,3,
+R00253,MED111,2022-23,2023-05-07,Neutral,Agree,Strongly agree,Strongly agree,Neutral,5,
+R00254,MED111,2022-23,2023-05-01,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Agree,5,
+R00255,MED111,2022-23,2023-05-04,Neutral,Agree,N/A,5,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R00256,MED111,2022-23,2023-04-28,Strongly agree,Disagree,Agree,Agree,Neutral,4,Not enough patient contact on some rotations.
+R00257,MED111,2022-23,2023-05-08,3,Neutral,Neutral,Neutral,Agree,5,
+R00258,MED111,2022-23,2023-05-09,Strongly agree,Agree,Agree,5,Agree,4,Lecturers were engaging and well prepared.
+R00259,MED111,2022-23,2023-05-03,Disagree,Strongly agree,Strongly agree,Strongly agree,Agree,3,
+R00260,MED111,2022-23,2023-05-03,Agree,2,Agree,Strongly agree,Strongly agree,4,More hands-on clinical exposure please.
+R00261,MED111,2022-23,2023-05-03,Agree,N/A,Agree,Strongly agree,Strongly agree,3,
+R00262,MED111,2022-23,2023-05-06,Strongly agree,2,Strongly agree,Strongly agree,Agree,3,Small-group tutors explained difficult concepts clearly.
+R00263,MED111,2022-23,2023-05-08,Agree,Disagree,4,4,5,3,Great preceptors who let us practise skills.
+R00264,MED111,2022-23,2023-05-07,Agree,Strongly agree,4,Agree,Agree,3,
+R00265,MED111,2022-23,2023-05-11,Agree,4,Neutral,Strongly agree,Agree,4,
+R00266,MED111,2022-23,2023-05-04,Agree,Agree,Disagree,5,Strongly agree,4,The course felt respectful and safe to speak in.
+R00267,MED111,2022-23,2023-05-10,Strongly agree,3,Neutral,N/A,Neutral,4,
+R00268,MED111,2022-23,2023-04-27,Agree,Agree,Agree,Strongly agree,Agree,4,
+R00269,MED111,2022-23,2023-04-30,Neutral,Disagree,Strongly agree,Strongly agree,Agree,5,Exam schedule clashed with rotation shifts.
+R00270,MED111,2022-23,2023-04-26,Strongly agree,Strongly agree,Disagree,5,Strongly agree,5,
+R00271,MED111,2022-23,2023-05-01,N/A,5,4,Neutral,Agree,4,Exam feedback arrived too late to help before the next block.
+R00272,MED111,2022-23,2023-05-07,Strongly agree,5,Agree,Neutral,Neutral,5,
+R00273,MED111,2022-23,2023-05-01,Agree,Strongly agree,Agree,Strongly agree,Strongly agree,5,
+R00274,MED111,2022-23,2023-05-09,Agree,Strongly agree,Agree,Agree,Agree,4,Not enough patient contact on some rotations.
+R00275,MED111,2022-23,2023-05-13,Strongly agree,Strongly agree,Neutral,Strongly agree,Strongly agree,4,
+R00276,MED111,2022-23,2023-05-06,Agree,Neutral,Strongly agree,N/A,Agree,5,
+R00277,MED111,2022-23,2023-05-03,5,5,4,Agree,Neutral,4,
+R00278,MED111,2022-23,2023-05-10,Strongly agree,Strongly agree,5,Strongly agree,Agree,5,
+R00279,MED111,2022-23,2023-05-09,Strongly agree,Strongly agree,Agree,Agree,Agree,4,
+R00280,MED111,2022-23,2023-04-29,5,Strongly agree,5,Agree,3,4,
+R00281,MED111,2022-23,2023-05-04,4,Agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00282,MED111,2022-23,2023-04-27,Agree,4,Agree,Strongly agree,Agree,4,
+R00283,MED111,2022-23,2023-04-26,Strongly agree,Strongly agree,Neutral,Agree,Strongly agree,3,Not enough patient contact on some rotations.
+R00284,MED111,2022-23,2023-05-01,3,3,Strongly agree,5,Strongly agree,3,Some lectures were rushed and hard to follow.
+R00285,MED111,2022-23,2023-04-28,5,N/A,4,Agree,Strongly agree,4,"Excellent teaching, best course so far."
+R00286,MED111,2022-23,2023-05-07,N/A,Neutral,4,Strongly agree,Agree,5,Exam schedule clashed with rotation shifts.
+R00287,MED111,2022-23,2023-05-04,Strongly agree,5,2,N/A,Strongly agree,4,
+R00288,MED111,2022-23,2023-05-08,Neutral,Agree,Strongly agree,Agree,Strongly agree,4,"Excellent teaching, best course so far."
+R00289,MED111,2022-23,2023-04-30,Agree,Agree,Neutral,4,Strongly agree,4,Simulation sessions built my confidence.
+R00290,MED111,2022-23,2023-05-08,4,Agree,Agree,Agree,Agree,4,
+R00291,MED111,2022-23,2023-04-27,Strongly agree,Strongly agree,Agree,N/A,Agree,3,
+R00292,MED111,2022-23,2023-04-30,Agree,N/A,Strongly agree,Strongly agree,5,4,
+R00293,MED111,2022-23,2023-05-13,Strongly agree,Agree,N/A,Strongly agree,Agree,4,Would value more community-led sessions.
+R00294,MED111,2022-23,2023-05-07,Strongly agree,Agree,Strongly agree,Neutral,Agree,4,
+R00295,MED111,2022-23,2023-05-08,Strongly agree,Strongly agree,Agree,Agree,Agree,5,
+R00296,MED111,2022-23,2023-05-10,Agree,Strongly agree,5,Agree,4,3,
+R00297,MED111,2022-23,2023-05-06,Neutral,Strongly agree,3,5,Agree,4,
+R00298,MED111,2022-23,2023-04-29,Agree,Agree,Agree,4,Agree,5,Simulation sessions built my confidence.
+R00299,MED111,2022-23,2023-05-05,4,Agree,Agree,Strongly agree,5,4,Felt burnt out by the end of the rotation.
+R00300,MED111,2022-23,2023-05-01,Neutral,N/A,Strongly agree,Strongly agree,Strongly agree,5,"Excellent teaching, best course so far."
+R00301,MED111,2022-23,2023-05-09,Agree,Neutral,Strongly agree,Agree,Agree,4,"Excellent teaching, best course so far."
+R00302,MED111,2022-23,2023-05-04,5,Agree,Agree,Agree,Agree,4,
+R00303,MED111,2022-23,2023-05-04,4,Strongly agree,5,5,Agree,4,Some lectures were rushed and hard to follow.
+R00304,MED111,2022-23,2023-04-29,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,5,More hands-on clinical exposure please.
+R00305,MED111,2022-23,2023-05-14,Strongly agree,Neutral,Neutral,5,N/A,4,
+R00306,MED111,2022-23,2023-05-13,Agree,Strongly agree,Agree,Agree,4,4,
+R00307,MED111,2022-23,2023-05-12,Strongly agree,4,Strongly agree,Agree,Strongly agree,5,
+R00308,MED111,2022-23,2023-05-06,Agree,Strongly agree,Neutral,Strongly agree,Agree,5,
+R00309,MED111,2022-23,2023-04-28,Neutral,3,Disagree,Strongly agree,Neutral,3,Great preceptors who let us practise skills.
+R00310,MED111,2022-23,2023-04-27,Strongly agree,Agree,5,Agree,N/A,3,
+R00311,MED111,2022-23,2023-05-08,Strongly agree,5,Neutral,Strongly agree,Agree,4,
+R00312,MED111,2022-23,2023-05-13,Agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00313,MED111,2022-23,2023-05-02,Neutral,3,Agree,Neutral,Strongly agree,4,Exam schedule clashed with rotation shifts.
+R00314,MED111,2023-24,2024-05-13,4,Agree,N/A,Neutral,Agree,5,
+R00315,MED111,2023-24,2024-05-05,N/A,Neutral,N/A,Strongly agree,Strongly agree,4,
+R00316,MED111,2023-24,2024-05-01,Strongly agree,Agree,Agree,Agree,3,4,
+R00317,MED111,2023-24,2024-05-07,Agree,4,Neutral,5,Strongly agree,5,
+R00318,MED111,2023-24,2024-05-06,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00319,MED111,2023-24,2024-05-04,Agree,Agree,Agree,Strongly agree,Agree,4,"Excellent teaching, best course so far."
+R00320,MED111,2023-24,2024-05-04,Strongly agree,3,3,Strongly agree,Agree,4,
+R00321,MED111,2023-24,2024-05-04,N/A,Strongly agree,Strongly agree,Neutral,Strongly agree,5,
+R00322,MED111,2023-24,2024-04-25,Neutral,Agree,Neutral,Strongly agree,Strongly agree,3,
+R00323,MED111,2023-24,2024-05-09,3,Strongly agree,Strongly agree,Agree,Strongly agree,3,Too much content for the time available.
+R00324,MED111,2023-24,2024-05-08,Strongly agree,Agree,Agree,Strongly agree,Agree,4,
+R00325,MED111,2023-24,2024-04-26,Agree,Agree,Strongly agree,Strongly agree,Neutral,4,
+R00326,MED111,2023-24,2024-05-08,4,Strongly agree,Agree,Agree,Agree,5,
+R00327,MED111,2023-24,2024-05-10,Agree,Agree,Agree,Agree,Strongly agree,5,Not enough patient contact on some rotations.
+R00328,MED111,2023-24,2024-05-07,Strongly agree,Agree,Agree,5,Strongly agree,5,
+R00329,MED111,2023-24,2024-05-02,4,Agree,Strongly agree,Neutral,4,3,
+R00330,MED111,2023-24,2024-05-01,N/A,Agree,4,Strongly agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00331,MED111,2023-24,2024-05-08,Agree,Strongly agree,Agree,Strongly agree,Strongly agree,5,Not enough patient contact on some rotations.
+R00332,MED111,2023-24,2024-05-12,Strongly agree,Strongly agree,Strongly agree,Agree,4,5,More hands-on clinical exposure please.
+R00333,MED111,2023-24,2024-04-30,N/A,Agree,Agree,N/A,Strongly agree,5,
+R00334,MED111,2023-24,2024-04-25,Agree,Strongly agree,4,Strongly agree,4,5,More hands-on clinical exposure please.
+R00335,MED111,2023-24,2024-05-07,Strongly agree,Agree,5,5,Strongly agree,5,
+R00336,MED111,2023-24,2024-05-01,Strongly agree,4,Agree,Strongly agree,Neutral,5,
+R00337,MED111,2023-24,2024-05-07,Strongly agree,Strongly agree,Strongly agree,Agree,Strongly agree,4,
+R00338,MED111,2023-24,2024-05-13,Agree,Agree,4,Strongly agree,Agree,4,
+R00339,MED111,2023-24,2024-05-10,Agree,Neutral,Agree,Strongly agree,Strongly agree,4,More hands-on clinical exposure please.
+R00340,MED111,2023-24,2024-04-25,Agree,Strongly agree,Strongly agree,Agree,Strongly agree,5,Some lectures were rushed and hard to follow.
+R00341,MED111,2023-24,2024-05-09,Agree,Agree,Strongly agree,Agree,Neutral,4,Great preceptors who let us practise skills.
+R00342,MED111,2023-24,2024-04-30,Agree,4,Strongly agree,Neutral,Agree,5,Lecturers were engaging and well prepared.
+R00343,MED111,2023-24,2024-05-13,Agree,Strongly agree,5,Strongly agree,Neutral,5,
+R00344,MED111,2023-24,2024-05-09,Agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00345,MED111,2023-24,2024-05-01,Strongly agree,Agree,3,4,Strongly agree,5,Not enough patient contact on some rotations.
+R00346,MED111,2023-24,2024-05-01,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,3,
+R00347,MED111,2023-24,2024-05-08,Strongly agree,Agree,Agree,Strongly agree,Neutral,4,Elders' teachings made this the most meaningful course.
+R00348,MED111,2023-24,2024-05-10,Strongly agree,Agree,Neutral,Neutral,Strongly agree,4,
+R00349,MED111,2023-24,2024-05-08,Strongly agree,Agree,Neutral,Agree,Strongly agree,3,Great preceptors who let us practise skills.
+R00350,MED111,2023-24,2024-05-08,5,Agree,Agree,4,4,4,Small-group tutors explained difficult concepts clearly.
+R00351,MED111,2023-24,2024-04-28,Agree,Agree,Agree,Agree,N/A,4,
+R00352,MED111,2023-24,2024-05-03,Agree,Strongly agree,Agree,Agree,Agree,4,"Excellent teaching, best course so far."
+R00353,MED111,2023-24,2024-04-30,Strongly agree,5,Strongly agree,Agree,3,5,
+R00354,MED111,2023-24,2024-05-14,Agree,Strongly agree,Agree,Agree,Neutral,3,
+R00355,MED111,2023-24,2024-05-05,Agree,4,Strongly agree,Strongly agree,Agree,5,Not enough patient contact on some rotations.
+R00356,MED111,2023-24,2024-05-08,Strongly agree,Neutral,Agree,Strongly agree,Agree,5,
+R00357,MED111,2023-24,2024-04-28,Strongly agree,Neutral,Strongly agree,Strongly agree,Agree,4,
+R00358,MED111,2023-24,2024-04-30,Agree,Strongly agree,4,Agree,Strongly agree,4,More hands-on clinical exposure please.
+R00359,MED111,2023-24,2024-04-27,Agree,Strongly agree,Strongly agree,Strongly agree,Agree,5,Wellness supports were easy to access.
+R00360,MED111,2023-24,2024-05-03,Agree,Agree,3,Agree,N/A,4,
+R00361,MED111,2023-24,2024-05-02,5,5,Agree,N/A,Agree,3,More hands-on clinical exposure please.
+R00362,MED111,2023-24,2024-05-11,4,Neutral,Agree,Agree,Agree,5,
+R00363,MED111,2023-24,2024-05-11,Agree,Neutral,Neutral,Agree,Agree,4,
+R00364,MED111,2023-24,2024-05-01,Strongly agree,Agree,Agree,Strongly agree,Agree,4,
+R00365,MED111,2023-24,2024-05-11,Disagree,Agree,Agree,Agree,Strongly agree,4,
+R00366,MED111,2023-24,2024-05-03,Agree,Agree,Strongly agree,Neutral,Strongly agree,5,
+R00367,MED111,2023-24,2024-05-14,Strongly agree,Agree,Agree,Neutral,Agree,4,
+R00368,MED111,2023-24,2024-05-05,Strongly agree,Neutral,4,Neutral,Neutral,3,Some lectures were rushed and hard to follow.
+R00369,MED111,2023-24,2024-04-27,Strongly agree,Agree,Neutral,Agree,Neutral,4,
+R00370,MED111,2023-24,2024-05-11,4,Agree,Neutral,Strongly agree,4,4,
+R00371,MED111,2023-24,2024-04-28,Neutral,Agree,Agree,3,Agree,4,
+R00372,MED111,2023-24,2024-05-06,Agree,Neutral,Strongly agree,Agree,Strongly agree,3,
+R00373,MED111,2023-24,2024-05-01,Strongly agree,Agree,5,Agree,3,4,I learned a lot about cultural safety and humility.
+R00374,MED111,2023-24,2024-05-13,Agree,Agree,3,Agree,Agree,4,Too much content for the time available.
+R00375,MED111,2023-24,2024-04-28,5,Neutral,Agree,Strongly agree,Agree,4,
+R00376,MED111,2023-24,2024-05-09,Neutral,Agree,Disagree,5,Agree,5,
+R00377,MED111,2023-24,2024-05-01,Strongly agree,N/A,Agree,Agree,4,4,
+R00378,MED111,2023-24,2024-05-12,Strongly agree,3,Agree,Strongly agree,Strongly agree,4,Not enough patient contact on some rotations.
+R00379,MED111,2023-24,2024-05-12,4,Agree,Agree,Agree,Agree,4,Lecturers were engaging and well prepared.
+R00380,MED111,2023-24,2024-05-05,Strongly agree,Strongly agree,Agree,Disagree,Strongly agree,4,Some lectures were rushed and hard to follow.
+R00381,MED111,2023-24,2024-04-29,3,3,Agree,Agree,Agree,4,
+R00382,MED111,2023-24,2024-04-26,Neutral,Strongly agree,Strongly agree,Strongly agree,Agree,4,
+R00383,MED111,2023-24,2024-05-08,Strongly agree,3,Strongly agree,Strongly agree,Strongly agree,5,
+R00384,MED111,2023-24,2024-05-10,Agree,Agree,Agree,Agree,Agree,4,
+R00385,MED111,2023-24,2024-05-11,5,Agree,Neutral,4,3,4,Scheduling was clear and organised.
+R00386,MED111,2023-24,2024-04-28,Agree,Agree,Agree,Agree,Strongly agree,5,Lecturers were engaging and well prepared.
+R00387,MED111,2023-24,2024-05-02,Strongly agree,Agree,5,Neutral,4,4,More hands-on clinical exposure please.
+R00388,MED111,2023-24,2024-05-05,Agree,Strongly agree,Neutral,Strongly agree,Agree,4,
+R00389,MED111,2023-24,2024-05-03,Agree,Strongly agree,Neutral,Strongly agree,5,4,
+R00390,MED111,2023-24,2024-05-09,Agree,Agree,Strongly agree,Neutral,Strongly agree,4,"Excellent teaching, best course so far."
+R00391,MED111,2023-24,2024-05-11,Strongly agree,Strongly agree,Strongly agree,N/A,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R00392,MED111,2023-24,2024-05-10,4,Agree,Agree,Strongly agree,Neutral,5,More hands-on clinical exposure please.
+R00393,MED111,2023-24,2024-05-10,Strongly agree,Agree,Strongly agree,Neutral,Neutral,4,
+R00394,MED111,2023-24,2024-04-27,Agree,4,N/A,Agree,Agree,4,
+R00395,MED111,2024-25,2025-05-13,Agree,Agree,5,Strongly agree,Neutral,5,
+R00396,MED111,2024-25,2025-04-26,Strongly agree,Strongly agree,Strongly agree,Neutral,Strongly agree,5,Some lectures were rushed and hard to follow.
+R00397,MED111,2024-25,2025-04-28,Strongly agree,Strongly agree,4,Strongly agree,Agree,5,Some lectures were rushed and hard to follow.
+R00398,MED111,2024-25,2025-04-29,Strongly agree,Agree,Neutral,Strongly agree,Strongly agree,4,
+R00399,MED111,2024-25,2025-05-06,Strongly agree,Agree,5,Strongly agree,Agree,4,
+R00400,MED111,2024-25,2025-05-03,Agree,Strongly agree,N/A,Strongly agree,Agree,4,Some lectures were rushed and hard to follow.
+R00401,MED111,2024-25,2025-05-07,Strongly agree,4,Neutral,Strongly agree,Strongly agree,4,
+R00402,MED111,2024-25,2025-05-04,Strongly agree,Agree,Agree,Neutral,Agree,4,Some lectures were rushed and hard to follow.
+R00403,MED111,2024-25,2025-04-28,5,Agree,Strongly agree,Neutral,Neutral,4,More hands-on clinical exposure please.
+R00404,MED111,2024-25,2025-05-05,5,Neutral,4,4,Neutral,5,
+R00405,MED111,2024-25,2025-05-03,Strongly agree,Strongly agree,N/A,Strongly agree,Strongly agree,5,
+R00406,MED111,2024-25,2025-04-30,Agree,Agree,4,Agree,Agree,4,Exam feedback arrived too late to help before the next block.
+R00407,MED111,2024-25,2025-05-10,3,Strongly agree,4,4,3,5,
+R00408,MED111,2024-25,2025-05-04,Disagree,Agree,Neutral,Strongly agree,Agree,4,Lecturers were engaging and well prepared.
+R00409,MED111,2024-25,2025-05-02,Agree,4,Strongly agree,5,5,4,Some lectures were rushed and hard to follow.
+R00410,MED111,2024-25,2025-05-13,Agree,N/A,4,Agree,Agree,5,Some lectures were rushed and hard to follow.
+R00411,MED111,2024-25,2025-04-30,Strongly agree,Neutral,Agree,Agree,Agree,3,
+R00412,MED111,2024-25,2025-05-08,Strongly agree,Agree,2,Strongly agree,Neutral,5,Small-group tutors explained difficult concepts clearly.
+R00413,MED111,2024-25,2025-05-03,Agree,Agree,4,Neutral,Agree,5,"Excellent teaching, best course so far."
+R00414,MED111,2024-25,2025-05-01,Strongly agree,Neutral,Neutral,Agree,Agree,5,
+R00415,MED111,2024-25,2025-05-01,Strongly agree,N/A,Disagree,Agree,Strongly agree,4,Small-group tutors explained difficult concepts clearly.
+R00416,MED111,2024-25,2025-05-13,Neutral,5,5,Agree,Strongly agree,4,
+R00417,MED111,2024-25,2025-04-27,Agree,Agree,Agree,Strongly agree,Strongly agree,4,Heavy reading load on top of clinical shifts.
+R00418,MED111,2024-25,2025-04-27,Strongly agree,Agree,Neutral,3,Strongly agree,3,
+R00419,MED111,2024-25,2025-05-10,4,Agree,Agree,Strongly agree,Agree,5,More hands-on clinical exposure please.
+R00420,MED111,2024-25,2025-05-11,Agree,Disagree,4,Agree,Agree,5,Too much content for the time available.
+R00421,MED111,2024-25,2025-05-07,Neutral,Neutral,4,Strongly agree,Strongly agree,3,Great preceptors who let us practise skills.
+R00422,MED111,2024-25,2025-05-10,Agree,Agree,4,Agree,Disagree,4,"Excellent teaching, best course so far."
+R00423,MED111,2024-25,2025-04-25,Agree,Agree,4,Agree,Agree,5,
+R00424,MED111,2024-25,2025-05-03,Neutral,3,Strongly agree,Agree,Neutral,4,
+R00425,MED111,2024-25,2025-05-09,Neutral,3,3,Strongly agree,4,4,
+R00426,MED111,2024-25,2025-05-13,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,5,
+R00427,MED111,2024-25,2025-05-12,Strongly agree,Agree,Agree,3,5,4,
+R00428,MED111,2024-25,2025-04-26,N/A,4,Neutral,Agree,Neutral,4,Not enough patient contact on some rotations.
+R00429,MED111,2024-25,2025-05-01,Strongly agree,Strongly agree,Agree,Agree,4,5,More hands-on clinical exposure please.
+R00430,MED111,2024-25,2025-05-12,Agree,Agree,Agree,Neutral,Strongly agree,4,
+R00431,MED111,2024-25,2025-05-06,Agree,Agree,2,Agree,5,5,Simulation sessions built my confidence.
+R00432,MED111,2024-25,2025-05-13,Agree,5,Neutral,Agree,Strongly agree,5,
+R00433,MED111,2024-25,2025-05-13,Strongly agree,Strongly agree,Neutral,4,Agree,5,
+R00434,MED111,2024-25,2025-05-10,Strongly agree,Agree,Neutral,5,Strongly agree,3,
+R00435,MED111,2024-25,2025-05-11,Neutral,N/A,Neutral,Strongly agree,Neutral,4,Great preceptors who let us practise skills.
+R00436,MED111,2024-25,2025-05-09,Agree,Strongly agree,Agree,Agree,Agree,5,
+R00437,MED111,2024-25,2025-05-08,Agree,Strongly agree,Agree,4,Strongly agree,4,
+R00438,MED111,2024-25,2025-05-11,4,Strongly agree,Strongly agree,Agree,4,3,
+R00439,MED111,2024-25,2025-04-26,Agree,Strongly agree,Strongly agree,N/A,4,4,
+R00440,MED111,2024-25,2025-05-13,Agree,Agree,Agree,N/A,Strongly agree,5,Lecturers were engaging and well prepared.
+R00441,MED111,2024-25,2025-04-28,5,Agree,Strongly agree,Agree,Agree,4,
+R00442,MED111,2024-25,2025-05-02,Strongly agree,Agree,Strongly agree,Neutral,Strongly agree,3,
+R00443,MED111,2024-25,2025-05-10,Agree,Agree,Agree,Strongly agree,Agree,2,
+R00444,MED111,2024-25,2025-05-14,Strongly agree,Neutral,Agree,Strongly agree,Neutral,4,"Excellent teaching, best course so far."
+R00445,MED111,2024-25,2025-05-08,Strongly agree,Agree,Strongly agree,Agree,Neutral,3,
+R00446,MED111,2024-25,2025-04-30,5,Strongly agree,Disagree,Agree,Agree,4,
+R00447,MED111,2024-25,2025-05-12,Strongly agree,Agree,Agree,N/A,Strongly agree,4,
+R00448,MED111,2024-25,2025-05-04,Strongly agree,Disagree,Neutral,4,Neutral,4,
+R00449,MED111,2024-25,2025-05-01,Agree,Agree,Agree,Strongly agree,Agree,5,
+R00450,MED111,2024-25,2025-04-25,4,Agree,Strongly agree,Strongly agree,Agree,4,"Excellent teaching, best course so far."
+R00451,MED111,2024-25,2025-05-06,Agree,Neutral,Strongly agree,Agree,Strongly agree,4,
+R00452,MED111,2024-25,2025-05-11,Agree,Agree,Disagree,Neutral,Neutral,5,
+R00453,MED111,2024-25,2025-04-26,Disagree,5,4,5,4,4,
+R00454,MED111,2024-25,2025-05-02,Agree,Agree,Neutral,Neutral,Agree,5,
+R00455,MED111,2024-25,2025-04-25,Strongly agree,Strongly agree,Agree,Agree,Neutral,3,More hands-on clinical exposure please.
+R00456,MED111,2024-25,2025-05-06,5,Agree,Agree,Neutral,4,5,
+R00457,MED111,2024-25,2025-05-13,Agree,Agree,Neutral,Strongly agree,Strongly agree,4,
+R00458,MED111,2024-25,2025-05-03,Neutral,Neutral,Disagree,Strongly agree,3,5,More hands-on clinical exposure please.
+R00459,MED111,2024-25,2025-05-04,Neutral,4,Neutral,Neutral,Strongly agree,4,
+R00460,MED111,2024-25,2025-05-08,Agree,Strongly agree,4,Strongly agree,Agree,4,
+R00461,MED111,2024-25,2025-05-01,Strongly agree,Neutral,Neutral,4,Strongly agree,4,
+R00462,MED111,2024-25,2025-05-14,Strongly agree,Agree,Disagree,Agree,Neutral,5,
+R00463,MED111,2024-25,2025-04-25,Neutral,Agree,4,Strongly agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00464,MED111,2024-25,2025-05-02,Strongly agree,Strongly agree,N/A,Agree,Agree,4,Some lectures were rushed and hard to follow.
+R00465,MED111,2024-25,2025-04-28,4,Agree,Strongly agree,Strongly agree,Agree,5,
+R00466,MED111,2024-25,2025-05-07,Agree,Agree,Neutral,Strongly agree,4,3,Not enough patient contact on some rotations.
+R00467,MED111,2024-25,2025-05-01,Agree,Agree,Agree,Strongly agree,Strongly agree,4,
+R00468,MED111,2024-25,2025-05-13,Strongly agree,Agree,Strongly agree,Strongly agree,Agree,5,
+R00469,MED111,2024-25,2025-05-02,Strongly agree,Agree,Agree,Agree,Neutral,4,
+R00470,MED111,2024-25,2025-05-08,Strongly agree,Agree,N/A,Agree,Agree,4,
+R00471,MED111,2024-25,2025-05-12,Agree,N/A,Agree,Strongly agree,Agree,5,
+R00472,MED111,2024-25,2025-05-01,Agree,Disagree,5,Agree,Agree,5,Not enough patient contact on some rotations.
+R00473,MED111,2024-25,2025-04-25,Neutral,N/A,Strongly agree,Neutral,4,5,
+R00474,MED111,2024-25,2025-05-01,Strongly agree,Agree,Neutral,Neutral,Neutral,5,
+R00475,MED111,2024-25,2025-04-28,Agree,N/A,Disagree,5,Agree,3,Great preceptors who let us practise skills.
+R00476,MED111,2024-25,2025-05-02,Agree,Neutral,5,Strongly agree,Strongly agree,4,
+R00477,MED111,2024-25,2025-05-07,Neutral,N/A,Strongly agree,Agree,Disagree,4,More hands-on clinical exposure please.
+R00478,MED111,2024-25,2025-05-12,Strongly agree,5,Agree,Strongly agree,Agree,4,Great preceptors who let us practise skills.
+R00479,MED111,2024-25,2025-05-04,Neutral,Neutral,5,Strongly agree,Agree,4,
+R00480,MED111,2024-25,2025-04-25,Agree,Neutral,Agree,Strongly agree,Strongly agree,4,"Excellent teaching, best course so far."
+R00481,MED111,2024-25,2025-05-14,Strongly agree,Neutral,N/A,Neutral,Strongly agree,3,Great preceptors who let us practise skills.
+R00482,MED111,2024-25,2025-05-02,N/A,Agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00483,MED111,2024-25,2025-05-01,Strongly agree,Strongly agree,Agree,4,5,4,
+R00484,MED111,2024-25,2025-05-04,N/A,3,Strongly agree,Agree,Strongly agree,4,
+R00485,MED111,2024-25,2025-04-28,Agree,Agree,Disagree,Agree,Agree,4,
+R00486,MED111,2024-25,2025-05-11,Agree,Agree,Strongly agree,Agree,Strongly agree,4,
+R00487,MED111,2024-25,2025-04-28,Strongly agree,4,Agree,Agree,Agree,5,
+R00488,MED111,2024-25,2025-05-06,Strongly agree,Strongly agree,5,4,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R00489,MED201,2023-24,2024-04-29,Neutral,Disagree,Strongly agree,4,Agree,5,
+R00490,MED201,2023-24,2024-04-25,Strongly agree,Disagree,Agree,Strongly agree,Strongly agree,4,
+R00491,MED201,2023-24,2024-05-05,Agree,Neutral,Neutral,Agree,Agree,5,Exam feedback arrived too late to help before the next block.
+R00492,MED201,2023-24,2024-04-28,Strongly agree,Neutral,3,Neutral,Neutral,3,Would like more detailed feedback on why answers were wrong.
+R00493,MED201,2023-24,2024-05-14,5,Disagree,Neutral,Agree,Neutral,3,
+R00494,MED201,2023-24,2024-04-29,Strongly agree,3,Disagree,Agree,Strongly agree,3,Great preceptors who let us practise skills.
+R00495,MED201,2023-24,2024-05-12,5,Disagree,Disagree,3,Agree,3,Too much content for the time available.
+R00496,MED201,2023-24,2024-05-07,Agree,Strongly disagree,Neutral,Agree,Agree,5,
+R00497,MED201,2023-24,2024-05-09,Strongly agree,Strongly agree,Neutral,Agree,Agree,4,
+R00498,MED201,2023-24,2024-04-26,Agree,Strongly disagree,2,N/A,Neutral,4,
+R00499,MED201,2023-24,2024-05-13,Agree,Agree,Agree,4,Agree,3,
+R00500,MED201,2023-24,2024-05-13,Agree,Disagree,Neutral,Agree,Neutral,3,
+R00501,MED201,2023-24,2024-05-03,Agree,Agree,Agree,Agree,4,4,We waited over four weeks for marks and comments.
+R00502,MED201,2023-24,2024-05-11,Agree,3,Agree,Agree,Neutral,4,
+R00503,MED201,2023-24,2024-05-09,Agree,Neutral,3,3,4,4,Workload felt balanced this year.
+R00504,MED201,2023-24,2024-04-25,Neutral,Neutral,Neutral,Strongly agree,Agree,5,We waited over four weeks for marks and comments.
+R00505,MED201,2023-24,2024-05-02,Neutral,Disagree,Agree,Neutral,Neutral,5,
+R00506,MED201,2023-24,2024-05-11,Agree,Neutral,Neutral,Agree,Disagree,4,
+R00507,MED201,2023-24,2024-04-27,Neutral,N/A,Neutral,Agree,Neutral,4,The course felt respectful and safe to speak in.
+R00508,MED201,2023-24,2024-05-05,2,1,Agree,Agree,Strongly agree,5,Would value more community-led sessions.
+R00509,MED201,2023-24,2024-04-29,5,N/A,Neutral,Strongly agree,4,3,
+R00510,MED201,2023-24,2024-04-25,Disagree,Neutral,Agree,5,Agree,4,
+R00511,MED201,2023-24,2024-05-12,Strongly agree,3,Agree,N/A,Neutral,4,
+R00512,MED201,2023-24,2024-05-03,Strongly agree,Neutral,Neutral,Strongly agree,3,5,Heavy reading load on top of clinical shifts.
+R00513,MED201,2023-24,2024-05-13,Agree,3,Strongly agree,Agree,Strongly agree,4,We waited over four weeks for marks and comments.
+R00514,MED201,2023-24,2024-04-27,Agree,Strongly disagree,Agree,Neutral,5,4,
+R00515,MED201,2023-24,2024-05-11,Neutral,Neutral,Agree,Strongly agree,Agree,5,Workload felt balanced this year.
+R00516,MED201,2023-24,2024-04-30,Strongly agree,2,Neutral,Strongly agree,Strongly agree,4,
+R00517,MED201,2023-24,2024-04-27,Agree,Disagree,Neutral,Agree,Agree,5,Long hours affected my wellbeing and sleep.
+R00518,MED201,2023-24,2024-05-14,Agree,Agree,Neutral,5,Agree,4,
+R00519,MED201,2023-24,2024-05-06,Neutral,Agree,Strongly agree,Strongly agree,5,4,Workload felt balanced this year.
+R00520,MED201,2023-24,2024-05-12,Neutral,Agree,Strongly disagree,Neutral,Neutral,4,
+R00521,MED201,2023-24,2024-05-04,Agree,Neutral,Neutral,Agree,Agree,5,
+R00522,MED201,2023-24,2024-05-06,Agree,Neutral,Agree,Strongly agree,Agree,4,Exam feedback arrived too late to help before the next block.
+R00523,MED201,2023-24,2024-05-02,Strongly agree,Disagree,Neutral,Agree,Agree,5,
+R00524,MED201,2023-24,2024-05-03,Agree,Agree,Neutral,Disagree,N/A,5,The workload in this block was overwhelming.
+R00525,MED201,2023-24,2024-04-26,Neutral,Neutral,Agree,Strongly agree,Strongly agree,3,
+R00526,MED201,2023-24,2024-05-03,Neutral,3,Disagree,Agree,Agree,3,
+R00527,MED201,2023-24,2024-04-27,Strongly agree,Disagree,Neutral,Strongly agree,Neutral,4,
+R00528,MED201,2023-24,2024-05-14,Agree,Disagree,Neutral,Strongly agree,Neutral,4,
+R00529,MED201,2023-24,2024-04-26,Strongly agree,Neutral,Disagree,Agree,5,5,The workload in this block was overwhelming.
+R00530,MED201,2023-24,2024-05-11,Neutral,Neutral,Disagree,5,Agree,5,
+R00531,MED201,2023-24,2024-04-25,Neutral,Neutral,Disagree,Strongly agree,Agree,4,
+R00532,MED201,2023-24,2024-04-26,Disagree,Agree,Agree,3,Agree,5,
+R00533,MED201,2023-24,2024-05-08,5,Neutral,Disagree,N/A,Strongly agree,2,
+R00534,MED201,2023-24,2024-05-02,5,Agree,Neutral,Neutral,Disagree,4,We waited over four weeks for marks and comments.
+R00535,MED201,2023-24,2024-05-11,N/A,2,Neutral,Agree,Neutral,3,
+R00536,MED201,2023-24,2024-04-25,Agree,Neutral,Agree,Strongly agree,5,4,
+R00537,MED201,2023-24,2024-05-02,Neutral,Strongly disagree,Agree,Agree,5,4,
+R00538,MED201,2023-24,2024-05-02,Neutral,Disagree,Neutral,Neutral,N/A,5,Exam feedback arrived too late to help before the next block.
+R00539,MED201,2023-24,2024-05-05,Agree,N/A,Agree,Strongly agree,4,3,
+R00540,MED201,2023-24,2024-05-08,Neutral,2,Agree,Agree,4,3,
+R00541,MED201,2023-24,2024-05-12,Agree,Disagree,3,Agree,Agree,4,
+R00542,MED201,2023-24,2024-05-11,Neutral,Disagree,Neutral,Agree,Strongly agree,3,
+R00543,MED201,2023-24,2024-05-05,Agree,Neutral,Agree,Agree,Neutral,4,
+R00544,MED201,2023-24,2024-05-04,N/A,Neutral,Strongly disagree,Neutral,Agree,4,We waited over four weeks for marks and comments.
+R00545,MED201,2023-24,2024-05-10,Neutral,Neutral,Neutral,4,Neutral,4,Too much content for the time available.
+R00546,MED201,2023-24,2024-05-04,Agree,Disagree,Disagree,Neutral,Neutral,5,
+R00547,MED201,2023-24,2024-05-02,Neutral,Neutral,3,Agree,Neutral,3,
+R00548,MED201,2023-24,2024-04-29,Agree,Agree,Neutral,Agree,Strongly agree,5,Felt burnt out by the end of the rotation.
+R00549,MED201,2023-24,2024-04-30,4,Agree,Strongly agree,Agree,2,4,
+R00550,MED201,2023-24,2024-05-12,Agree,Strongly agree,Agree,Agree,Agree,4,
+R00551,MED201,2023-24,2024-05-05,4,Neutral,Disagree,Neutral,Agree,3,
+R00552,MED201,2023-24,2024-04-27,Strongly agree,Neutral,Agree,Neutral,4,4,
+R00553,MED201,2023-24,2024-04-25,Agree,Neutral,Agree,Disagree,Agree,4,
+R00554,MED201,2023-24,2024-05-01,4,Disagree,Neutral,Agree,Agree,4,The workload in this block was overwhelming.
+R00555,MED201,2023-24,2024-04-26,Agree,Agree,4,3,4,3,Workload felt balanced this year.
+R00556,MED201,2023-24,2024-04-25,4,Neutral,Disagree,Neutral,N/A,4,Would like more detailed feedback on why answers were wrong.
+R00557,MED201,2023-24,2024-05-05,Neutral,Neutral,N/A,Strongly agree,Strongly agree,4,Elders' teachings made this the most meaningful course.
+R00558,MED201,2023-24,2024-05-04,Agree,Neutral,Neutral,2,Agree,4,Workload felt balanced this year.
+R00559,MED201,2023-24,2024-05-06,Strongly agree,Disagree,Neutral,Neutral,Neutral,2,Would like more detailed feedback on why answers were wrong.
+R00560,MED201,2023-24,2024-05-01,4,Disagree,Neutral,3,Agree,4,
+R00561,MED201,2023-24,2024-05-11,Agree,2,Neutral,Disagree,Agree,4,"Excellent teaching, best course so far."
+R00562,MED201,2023-24,2024-05-14,Neutral,Disagree,Neutral,Agree,4,4,Exam feedback arrived too late to help before the next block.
+R00563,MED201,2023-24,2024-05-11,Neutral,Neutral,Neutral,Neutral,Agree,4,Would like more detailed feedback on why answers were wrong.
+R00564,MED201,2023-24,2024-04-27,Agree,Neutral,2,N/A,Strongly agree,4,
+R00565,MED201,2023-24,2024-04-28,4,Neutral,3,4,Neutral,4,Would like more detailed feedback on why answers were wrong.
+R00566,MED201,2023-24,2024-05-13,Agree,N/A,Neutral,Strongly agree,4,4,
+R00567,MED201,2023-24,2024-05-09,Agree,Disagree,Neutral,Neutral,3,4,
+R00568,MED201,2023-24,2024-05-04,Agree,Neutral,Agree,Agree,Agree,4,
+R00569,MED201,2023-24,2024-04-26,Agree,Agree,Agree,Neutral,Agree,4,Exam feedback arrived too late to help before the next block.
+R00570,MED201,2023-24,2024-05-06,Agree,Agree,Disagree,Strongly agree,Agree,4,Too much content for the time available.
+R00571,MED201,2023-24,2024-05-11,4,4,Neutral,Strongly agree,Agree,4,
+R00572,MED201,2023-24,2024-05-11,Agree,Neutral,4,Agree,Agree,5,The course felt respectful and safe to speak in.
+R00573,MED201,2024-25,2025-05-05,Agree,N/A,Disagree,Strongly agree,4,3,
+R00574,MED201,2024-25,2025-05-05,3,4,Neutral,2,Disagree,5,
+R00575,MED201,2024-25,2025-05-08,Agree,Neutral,Agree,Agree,Strongly agree,4,
+R00576,MED201,2024-25,2025-05-06,Agree,2,Neutral,Strongly agree,Agree,5,Exam feedback arrived too late to help before the next block.
+R00577,MED201,2024-25,2025-04-27,4,Neutral,3,4,Agree,3,Wellness supports were easy to access.
+R00578,MED201,2024-25,2025-05-07,Strongly agree,Neutral,Disagree,Strongly agree,Agree,5,
+R00579,MED201,2024-25,2025-05-01,Strongly agree,Neutral,Neutral,2,Agree,4,Heavy reading load on top of clinical shifts.
+R00580,MED201,2024-25,2025-05-13,Agree,N/A,Neutral,Agree,Agree,4,
+R00581,MED201,2024-25,2025-04-29,Neutral,Neutral,Neutral,Strongly agree,Neutral,4,Exam feedback arrived too late to help before the next block.
+R00582,MED201,2024-25,2025-05-02,Neutral,Disagree,Disagree,Neutral,Agree,4,
+R00583,MED201,2024-25,2025-04-28,Strongly agree,Disagree,Neutral,Neutral,Agree,4,Lecturers were engaging and well prepared.
+R00584,MED201,2024-25,2025-05-07,Agree,Agree,5,Strongly agree,Strongly agree,5,We waited over four weeks for marks and comments.
+R00585,MED201,2024-25,2025-05-02,Neutral,Neutral,Neutral,Neutral,Neutral,4,
+R00586,MED201,2024-25,2025-05-12,Neutral,Neutral,Strongly agree,Strongly agree,Agree,3,Exam schedule clashed with rotation shifts.
+R00587,MED201,2024-25,2025-04-26,Strongly agree,Neutral,4,Strongly agree,2,2,
+R00588,MED201,2024-25,2025-04-26,Agree,Neutral,3,3,5,4,
+R00589,MED201,2024-25,2025-05-05,N/A,Neutral,Disagree,Neutral,Strongly agree,4,
+R00590,MED201,2024-25,2025-04-30,Disagree,Disagree,5,Neutral,Agree,4,
+R00591,MED201,2024-25,2025-05-12,Neutral,Neutral,Disagree,Neutral,Agree,4,
+R00592,MED201,2024-25,2025-05-14,Neutral,N/A,Agree,4,Strongly agree,4,We waited over four weeks for marks and comments.
+R00593,MED201,2024-25,2025-04-29,Agree,Disagree,Neutral,4,Agree,4,Feedback on practice questions was really useful.
+R00594,MED201,2024-25,2025-04-25,Disagree,2,Neutral,Disagree,Disagree,3,The workload in this block was overwhelming.
+R00595,MED201,2024-25,2025-05-12,Neutral,2,Neutral,4,Agree,5,"Excellent teaching, best course so far."
+R00596,MED201,2024-25,2025-05-12,Agree,Disagree,Neutral,Neutral,Agree,4,The course felt respectful and safe to speak in.
+R00597,MED201,2024-25,2025-04-28,4,Neutral,Agree,Agree,Strongly agree,3,
+R00598,MED201,2024-25,2025-05-01,4,Disagree,Disagree,Agree,Agree,4,Would like more detailed feedback on why answers were wrong.
+R00599,MED201,2024-25,2025-05-06,Agree,N/A,Neutral,Neutral,Agree,4,
+R00600,MED201,2024-25,2025-05-11,Strongly agree,2,Agree,Strongly agree,5,4,Would like more detailed feedback on why answers were wrong.
+R00601,MED201,2024-25,2025-05-02,Strongly agree,Disagree,Agree,4,Strongly agree,4,
+R00602,MED201,2024-25,2025-05-09,Neutral,Neutral,Disagree,N/A,Neutral,5,Exam feedback arrived too late to help before the next block.
+R00603,MED201,2024-25,2025-04-29,Neutral,Agree,Neutral,Strongly agree,Agree,4,
+R00604,MED201,2024-25,2025-05-02,Strongly agree,Disagree,5,Strongly agree,Agree,4,
+R00605,MED201,2024-25,2025-05-08,4,Strongly agree,Neutral,Strongly agree,Neutral,4,
+R00606,MED201,2024-25,2025-04-28,3,Neutral,Strongly disagree,Strongly agree,4,3,Exam schedule clashed with rotation shifts.
+R00607,MED201,2024-25,2025-05-08,5,Strongly disagree,Agree,Strongly agree,4,3,Heavy reading load on top of clinical shifts.
+R00608,MED201,2024-25,2025-05-07,Neutral,Disagree,Neutral,Agree,Agree,3,Workload felt balanced this year.
+R00609,MED201,2024-25,2025-05-12,Agree,Agree,Agree,Neutral,Neutral,3,
+R00610,MED201,2024-25,2025-05-10,Agree,Neutral,Disagree,2,5,3,
+R00611,MED201,2024-25,2025-05-10,5,Neutral,Neutral,2,Strongly agree,4,Exam feedback arrived too late to help before the next block.
+R00612,MED201,2024-25,2025-05-02,Strongly agree,Neutral,2,Agree,Agree,4,
+R00613,MED201,2024-25,2025-05-14,3,Disagree,Neutral,Agree,Agree,3,
+R00614,MED201,2024-25,2025-05-14,Neutral,Disagree,3,Agree,Neutral,4,Small-group tutors explained difficult concepts clearly.
+R00615,MED201,2024-25,2025-05-01,3,4,Neutral,Agree,Neutral,5,Exam feedback arrived too late to help before the next block.
+R00616,MED201,2024-25,2025-05-03,Agree,Neutral,4,N/A,4,4,We waited over four weeks for marks and comments.
+R00617,MED201,2024-25,2025-05-03,Neutral,Neutral,Strongly agree,Neutral,Agree,4,
+R00618,MED201,2024-25,2025-05-01,Neutral,Strongly disagree,Disagree,Strongly agree,Agree,4,
+R00619,MED201,2024-25,2025-05-01,Disagree,2,Neutral,Agree,Agree,4,
+R00620,MED201,2024-25,2025-04-30,Agree,Neutral,Agree,4,Agree,4,
+R00621,MED201,2024-25,2025-05-07,N/A,Disagree,Agree,Neutral,Agree,4,
+R00622,MED201,2024-25,2025-05-13,Agree,Disagree,Disagree,4,Strongly agree,3,Too much content for the time available.
+R00623,MED201,2024-25,2025-05-10,Neutral,N/A,Agree,Agree,Agree,5,Would like more detailed feedback on why answers were wrong.
+R00624,MED201,2024-25,2025-04-29,Agree,Disagree,Agree,Agree,Agree,4,
+R00625,MED201,2024-25,2025-05-06,Agree,2,Disagree,Neutral,Agree,3,
+R00626,MED201,2024-25,2025-05-05,Strongly agree,Neutral,Agree,Agree,Strongly agree,4,
+R00627,MED201,2024-25,2025-04-26,Disagree,Neutral,Disagree,Strongly agree,Strongly agree,5,
+R00628,MED201,2024-25,2025-04-26,Agree,Strongly disagree,3,Agree,Strongly agree,4,The workload in this block was overwhelming.
+R00629,MED201,2024-25,2025-05-14,Neutral,2,Neutral,4,Strongly agree,3,
+R00630,MED201,2024-25,2025-05-10,Agree,Strongly disagree,Agree,Strongly agree,Strongly agree,5,Feedback on practice questions was really useful.
+R00631,MED201,2024-25,2025-04-25,Agree,Neutral,2,Agree,Agree,4,We waited over four weeks for marks and comments.
+R00632,MED201,2024-25,2025-04-28,Agree,Neutral,Neutral,Strongly agree,Agree,4,
+R00633,MED201,2024-25,2025-05-14,Neutral,Disagree,4,Agree,Agree,4,We waited over four weeks for marks and comments.
+R00634,MED201,2024-25,2025-05-14,3,Neutral,Neutral,Agree,Agree,5,We waited over four weeks for marks and comments.
+R00635,MED201,2024-25,2025-05-10,Strongly agree,1,Neutral,Agree,Agree,4,
+R00636,MED201,2024-25,2025-04-26,Agree,Agree,4,Agree,Agree,4,
+R00637,MED201,2024-25,2025-05-14,Agree,2,Neutral,Disagree,5,3,
+R00638,MED201,2024-25,2025-04-25,Neutral,Disagree,Agree,Agree,4,5,
+R00639,MED201,2024-25,2025-04-30,Strongly agree,Neutral,1,Strongly agree,Strongly agree,4,
+R00640,MED201,2024-25,2025-04-25,Agree,Neutral,Neutral,Neutral,Neutral,3,
+R00641,MED201,2024-25,2025-04-25,Neutral,Neutral,Agree,Disagree,Neutral,3,
+R00642,MED201,2024-25,2025-04-30,Agree,Disagree,Neutral,Neutral,N/A,4,
+R00643,MED201,2024-25,2025-05-01,Neutral,2,N/A,5,4,4,
+R00644,MED201,2024-25,2025-04-26,4,Strongly disagree,Agree,Agree,Neutral,3,More hands-on clinical exposure please.
+R00645,MED201,2024-25,2025-05-02,Agree,1,Neutral,Disagree,4,4,
+R00646,MED201,2024-25,2025-04-27,Agree,Disagree,Neutral,N/A,Agree,3,Feedback on practice questions was really useful.
+R00647,MED201,2024-25,2025-05-07,Disagree,Agree,Agree,3,Neutral,4,Too much content for the time available.
+R00648,MED201,2024-25,2025-05-06,Agree,4,2,Agree,Neutral,3,
+R00649,MED201,2024-25,2025-05-13,Strongly agree,Disagree,Neutral,Agree,2,5,
+R00650,MED201,2024-25,2025-05-11,Neutral,4,Neutral,Neutral,Neutral,5,
+R00651,MED201,2024-25,2025-05-08,Agree,2,Agree,Neutral,Strongly agree,4,
+R00652,MED201,2024-25,2025-05-09,3,Neutral,Neutral,Agree,5,4,
+R00653,MED201,2024-25,2025-05-07,Agree,2,Neutral,Agree,Strongly agree,4,We waited over four weeks for marks and comments.
+R00654,MED201,2024-25,2025-05-09,Neutral,Neutral,4,4,N/A,4,Exam feedback arrived too late to help before the next block.
+R00655,MED201,2024-25,2025-04-30,Agree,3,Disagree,2,Agree,5,Feedback on practice questions was really useful.
+R00656,MED201,2024-25,2025-05-09,Strongly agree,Neutral,Neutral,Neutral,Agree,3,
+R00657,MED201,2024-25,2025-05-02,Neutral,Disagree,Strongly agree,Neutral,Neutral,5,Exam feedback arrived too late to help before the next block.
+R00658,MED201,2024-25,2025-04-26,Neutral,Strongly disagree,Neutral,Agree,Neutral,3,
+R00659,MED201,2024-25,2025-05-13,Agree,Disagree,4,Neutral,Agree,4,
+R00660,MED201,2024-25,2025-05-06,Neutral,Neutral,Agree,Strongly agree,Agree,4,
+R00661,MED201,2024-25,2025-05-09,Strongly agree,Neutral,3,Agree,Strongly agree,3,Heavy reading load on top of clinical shifts.
+R00662,MED201,2024-25,2025-05-05,Strongly agree,3,4,4,N/A,5,Feedback on practice questions was really useful.
+R00663,MED201,2024-25,2025-05-12,Agree,Neutral,Neutral,Agree,Neutral,3,
+R00664,MED201,2024-25,2025-05-07,3,Agree,Neutral,Strongly agree,Neutral,3,
+R00665,MED201,2024-25,2025-05-12,Agree,Disagree,Agree,Agree,3,4,
+R00666,MED201,2024-25,2025-05-07,N/A,3,Neutral,Agree,Strongly agree,4,
+R00667,MED211,2023-24,2024-05-11,Agree,Agree,Neutral,4,Strongly agree,5,Elders' teachings made this the most meaningful course.
+R00668,MED211,2023-24,2024-05-14,3,Agree,Neutral,5,3,4,
+R00669,MED211,2023-24,2024-04-30,3,Agree,Agree,Strongly agree,Strongly agree,4,
+R00670,MED211,2023-24,2024-04-27,N/A,Strongly agree,Neutral,Strongly agree,Agree,4,Exam schedule clashed with rotation shifts.
+R00671,MED211,2023-24,2024-05-05,Neutral,Agree,Agree,Strongly agree,Agree,3,Exam schedule clashed with rotation shifts.
+R00672,MED211,2023-24,2024-05-09,Agree,Neutral,Agree,Strongly agree,Neutral,4,
+R00673,MED211,2023-24,2024-05-04,Strongly agree,Agree,Neutral,Neutral,Agree,5,
+R00674,MED211,2023-24,2024-05-10,Strongly agree,Agree,Strongly agree,Strongly agree,Strongly agree,3,Exam schedule clashed with rotation shifts.
+R00675,MED211,2023-24,2024-05-10,Strongly agree,Agree,Agree,Agree,Agree,5,
+R00676,MED211,2023-24,2024-05-06,Strongly agree,Strongly agree,Neutral,Agree,Agree,5,
+R00677,MED211,2023-24,2024-05-01,Agree,Agree,Strongly agree,Agree,Neutral,5,Timetable changes were announced at short notice.
+R00678,MED211,2023-24,2024-05-09,5,Agree,Neutral,Strongly agree,Agree,4,Timetable changes were announced at short notice.
+R00679,MED211,2023-24,2024-04-30,Neutral,Agree,Strongly agree,Strongly agree,Neutral,4,Scheduling was clear and organised.
+R00680,MED211,2023-24,2024-05-03,Neutral,Agree,N/A,Agree,Neutral,4,Scheduling was clear and organised.
+R00681,MED211,2023-24,2024-05-09,Agree,Strongly agree,Agree,Strongly agree,Agree,4,
+R00682,MED211,2023-24,2024-05-07,Agree,Neutral,4,Agree,Agree,2,
+R00683,MED211,2023-24,2024-04-25,Agree,Agree,N/A,Agree,Agree,3,
+R00684,MED211,2023-24,2024-05-09,3,Strongly agree,Agree,Agree,Agree,4,
+R00685,MED211,2023-24,2024-04-25,N/A,Strongly agree,4,Agree,Agree,3,
+R00686,MED211,2023-24,2024-04-25,Agree,Neutral,4,Strongly agree,Agree,4,
+R00687,MED211,2023-24,2024-04-25,Agree,Neutral,Agree,Neutral,Neutral,4,Scheduling was clear and organised.
+R00688,MED211,2023-24,2024-05-03,Agree,Neutral,Agree,Neutral,Strongly agree,4,Timetable changes were announced at short notice.
+R00689,MED211,2023-24,2024-05-08,Agree,Neutral,Neutral,Neutral,Neutral,4,
+R00690,MED211,2023-24,2024-05-05,Neutral,Agree,Agree,Agree,N/A,5,
+R00691,MED211,2023-24,2024-04-27,Agree,Agree,Neutral,5,Agree,4,
+R00692,MED211,2023-24,2024-05-11,N/A,Strongly agree,Strongly agree,5,Strongly agree,4,
+R00693,MED211,2023-24,2024-04-28,4,Disagree,Neutral,Agree,Strongly agree,4,
+R00694,MED211,2023-24,2024-04-28,Agree,2,Agree,5,Neutral,5,Lecturers were engaging and well prepared.
+R00695,MED211,2023-24,2024-05-02,Strongly agree,Agree,Agree,Agree,Strongly agree,4,
+R00696,MED211,2023-24,2024-05-04,Agree,Strongly agree,Disagree,Agree,Agree,5,
+R00697,MED211,2023-24,2024-05-11,Agree,Agree,Disagree,Agree,5,4,Scheduling was clear and organised.
+R00698,MED211,2023-24,2024-04-29,Agree,Strongly agree,Strongly agree,4,N/A,3,
+R00699,MED211,2023-24,2024-05-04,Strongly agree,Agree,Agree,4,Disagree,3,Simulation sessions built my confidence.
+R00700,MED211,2023-24,2024-05-11,N/A,Disagree,Neutral,Strongly agree,Strongly agree,3,
+R00701,MED211,2023-24,2024-05-02,Agree,3,N/A,3,Strongly agree,4,More hands-on clinical exposure please.
+R00702,MED211,2023-24,2024-05-10,Agree,Disagree,N/A,3,Strongly agree,4,
+R00703,MED211,2023-24,2024-04-25,Strongly agree,Strongly agree,4,Strongly agree,N/A,5,More hands-on clinical exposure please.
+R00704,MED211,2023-24,2024-04-29,5,Strongly agree,Strongly agree,Strongly agree,4,5,Great preceptors who let us practise skills.
+R00705,MED211,2023-24,2024-04-27,Agree,Agree,4,Agree,Agree,3,
+R00706,MED211,2023-24,2024-05-05,Agree,Agree,4,Neutral,Neutral,4,
+R00707,MED211,2023-24,2024-04-25,Strongly agree,Neutral,Agree,Agree,Agree,5,Simulation sessions built my confidence.
+R00708,MED211,2023-24,2024-05-09,Agree,N/A,Agree,Strongly agree,Strongly agree,4,Would value more community-led sessions.
+R00709,MED211,2023-24,2024-04-26,Neutral,4,2,5,Neutral,3,
+R00710,MED211,2023-24,2024-04-28,Agree,3,3,Agree,Neutral,4,
+R00711,MED211,2023-24,2024-05-05,Agree,Agree,Disagree,Strongly agree,Strongly agree,4,
+R00712,MED211,2023-24,2024-04-28,Neutral,Strongly agree,N/A,Strongly agree,Agree,5,Exam schedule clashed with rotation shifts.
+R00713,MED211,2023-24,2024-04-26,Strongly agree,Agree,Agree,Agree,5,4,
+R00714,MED211,2023-24,2024-04-25,Neutral,Neutral,4,Strongly agree,Agree,4,Great preceptors who let us practise skills.
+R00715,MED211,2023-24,2024-04-26,4,Agree,Agree,Agree,Strongly agree,4,Scheduling was clear and organised.
+R00716,MED211,2023-24,2024-05-09,Strongly agree,Agree,Neutral,4,Agree,3,Timetable changes were announced at short notice.
+R00717,MED211,2023-24,2024-05-06,Neutral,Agree,Agree,Strongly agree,Agree,3,Not enough patient contact on some rotations.
+R00718,MED211,2023-24,2024-05-14,Strongly agree,N/A,Strongly agree,5,Strongly agree,3,Heavy reading load on top of clinical shifts.
+R00719,MED211,2023-24,2024-05-07,3,Strongly agree,Neutral,Strongly agree,Strongly agree,3,
+R00720,MED211,2023-24,2024-04-25,Neutral,3,Neutral,Agree,N/A,4,
+R00721,MED211,2023-24,2024-04-27,Strongly agree,Neutral,Strongly agree,Neutral,Agree,5,
+R00722,MED211,2023-24,2024-04-26,Neutral,Agree,Strongly agree,Agree,N/A,5,
+R00723,MED211,2023-24,2024-04-27,4,Strongly agree,Agree,Strongly agree,Neutral,4,
+R00724,MED211,2023-24,2024-05-05,N/A,Agree,Agree,Neutral,Agree,4,Not enough patient contact on some rotations.
+R00725,MED211,2023-24,2024-04-27,Agree,Strongly agree,Strongly agree,Strongly agree,5,3,
+R00726,MED211,2023-24,2024-04-25,Agree,Neutral,Neutral,Agree,Strongly agree,4,
+R00727,MED211,2023-24,2024-04-29,Neutral,Agree,Neutral,Strongly agree,Strongly agree,4,
+R00728,MED211,2023-24,2024-05-09,Agree,3,Disagree,5,4,3,Exam schedule clashed with rotation shifts.
+R00729,MED211,2023-24,2024-05-10,Agree,Strongly agree,4,Agree,Neutral,4,Workload felt balanced this year.
+R00730,MED211,2023-24,2024-05-09,Strongly agree,Agree,5,Neutral,4,3,
+R00731,MED211,2023-24,2024-05-12,5,Agree,Agree,Strongly agree,Agree,5,
+R00732,MED211,2023-24,2024-05-10,Agree,Agree,Strongly agree,Strongly agree,4,3,
+R00733,MED211,2023-24,2024-05-05,Agree,4,Agree,5,Agree,5,
+R00734,MED211,2024-25,2025-05-05,Strongly agree,Agree,Strongly agree,5,Agree,4,Scheduling was clear and organised.
+R00735,MED211,2024-25,2025-05-01,Strongly agree,N/A,Neutral,Neutral,Neutral,4,Not enough patient contact on some rotations.
+R00736,MED211,2024-25,2025-05-08,Strongly agree,Agree,Agree,Neutral,4,4,
+R00737,MED211,2024-25,2025-05-13,Agree,Disagree,Neutral,Agree,Strongly agree,4,
+R00738,MED211,2024-25,2025-05-03,Neutral,Strongly agree,5,Strongly agree,Agree,4,
+R00739,MED211,2024-25,2025-04-29,Neutral,Strongly agree,Agree,Agree,Agree,4,I learned a lot about cultural safety and humility.
+R00740,MED211,2024-25,2025-04-29,Agree,Strongly agree,Disagree,Agree,Agree,4,
+R00741,MED211,2024-25,2025-04-30,Agree,Agree,Neutral,Strongly agree,Strongly agree,3,
+R00742,MED211,2024-25,2025-04-27,Strongly agree,Agree,Agree,Agree,Agree,5,Simulation sessions built my confidence.
+R00743,MED211,2024-25,2025-04-30,Neutral,Neutral,Agree,Disagree,Strongly agree,3,
+R00744,MED211,2024-25,2025-04-30,Strongly agree,Strongly agree,Neutral,Agree,Strongly agree,3,
+R00745,MED211,2024-25,2025-05-02,Disagree,Agree,Neutral,Agree,Neutral,3,
+R00746,MED211,2024-25,2025-05-06,4,N/A,Agree,Neutral,Agree,4,Not enough patient contact on some rotations.
+R00747,MED211,2024-25,2025-05-03,Agree,Agree,Strongly agree,Strongly agree,3,4,
+R00748,MED211,2024-25,2025-05-02,4,Neutral,Disagree,4,Strongly agree,3,Scheduling was clear and organised.
+R00749,MED211,2024-25,2025-05-02,Agree,Agree,Neutral,N/A,Neutral,3,
+R00750,MED211,2024-25,2025-05-02,Strongly agree,4,Neutral,Agree,Neutral,4,
+R00751,MED211,2024-25,2025-05-09,4,Agree,Strongly disagree,Strongly agree,Agree,4,Great preceptors who let us practise skills.
+R00752,MED211,2024-25,2025-05-09,Agree,Agree,Agree,Neutral,Neutral,4,
+R00753,MED211,2024-25,2025-05-11,Neutral,Strongly agree,Agree,Agree,Agree,4,Simulation sessions built my confidence.
+R00754,MED211,2024-25,2025-04-27,Strongly agree,Agree,Agree,Neutral,5,3,Timetable changes were announced at short notice.
+R00755,MED211,2024-25,2025-05-13,Disagree,5,3,Agree,Agree,4,The workload in this block was overwhelming.
+R00756,MED211,2024-25,2025-05-13,Agree,2,Agree,4,Agree,4,Timetable changes were announced at short notice.
+R00757,MED211,2024-25,2025-05-10,Neutral,5,3,Agree,Neutral,5,
+R00758,MED211,2024-25,2025-04-25,Agree,Agree,Neutral,Neutral,4,3,Not enough patient contact on some rotations.
+R00759,MED211,2024-25,2025-05-09,Strongly agree,Strongly agree,2,Agree,5,5,Not enough patient contact on some rotations.
+R00760,MED211,2024-25,2025-05-11,Agree,3,Agree,Strongly agree,Strongly agree,5,
+R00761,MED211,2024-25,2025-05-13,Agree,Agree,Agree,Agree,5,5,
+R00762,MED211,2024-25,2025-05-01,Strongly agree,Agree,Strongly disagree,Strongly agree,3,4,
+R00763,MED211,2024-25,2025-04-27,Agree,Strongly agree,Agree,Disagree,Agree,5,Scheduling was clear and organised.
+R00764,MED211,2024-25,2025-04-27,Agree,Agree,Strongly agree,Strongly agree,3,4,
+R00765,MED211,2024-25,2025-05-06,Disagree,4,Agree,Neutral,Agree,4,Simulation sessions built my confidence.
+R00766,MED211,2024-25,2025-05-14,Agree,Agree,Neutral,Neutral,Agree,5,Exam feedback arrived too late to help before the next block.
+R00767,MED211,2024-25,2025-04-28,Agree,4,Agree,Strongly agree,4,5,More hands-on clinical exposure please.
+R00768,MED211,2024-25,2025-05-10,4,Agree,Agree,Strongly agree,Agree,4,Lecturers were engaging and well prepared.
+R00769,MED211,2024-25,2025-05-06,Agree,Neutral,Neutral,3,Strongly agree,4,
+R00770,MED211,2024-25,2025-04-30,N/A,Agree,4,Neutral,Strongly agree,4,Great preceptors who let us practise skills.
+R00771,MED211,2024-25,2025-05-13,Agree,Agree,Neutral,4,Agree,4,
+R00772,MED211,2024-25,2025-04-29,Agree,Neutral,Strongly agree,3,Strongly agree,5,Not enough patient contact on some rotations.
+R00773,MED211,2024-25,2025-05-14,Agree,Agree,Strongly agree,Strongly agree,4,3,Small-group tutors explained difficult concepts clearly.
+R00774,MED211,2024-25,2025-05-07,4,Agree,Agree,Agree,Agree,3,
+R00775,MED211,2024-25,2025-05-02,Agree,Agree,Neutral,Strongly agree,Neutral,5,
+R00776,MED211,2024-25,2025-05-07,Neutral,Neutral,N/A,Agree,Agree,4,
+R00777,MED211,2024-25,2025-04-27,Agree,Strongly agree,Neutral,4,Strongly agree,4,Simulation sessions built my confidence.
+R00778,MED211,2024-25,2025-05-12,Agree,4,4,3,4,4,
+R00779,MED211,2024-25,2025-05-06,Strongly agree,Agree,N/A,Agree,Strongly agree,3,
+R00780,MED211,2024-25,2025-05-04,Agree,Agree,Strongly agree,Strongly agree,Agree,3,
+R00781,MED211,2024-25,2025-05-10,3,Neutral,5,Strongly agree,4,5,Exam schedule clashed with rotation shifts.
+R00782,MED211,2024-25,2025-04-30,4,Neutral,Neutral,Strongly agree,Agree,5,
+R00783,MED211,2024-25,2025-05-11,Agree,Strongly agree,Strongly agree,N/A,3,4,
+R00784,MED211,2024-25,2025-05-05,Agree,Neutral,Strongly agree,Agree,Agree,3,Timetable changes were announced at short notice.
+R00785,MED211,2024-25,2025-04-27,Neutral,Agree,Strongly agree,Agree,Agree,5,
+R00786,MED211,2024-25,2025-04-30,Agree,2,Agree,3,Agree,4,Simulation sessions built my confidence.
+R00787,MED211,2024-25,2025-05-09,Strongly agree,5,Disagree,Strongly agree,Strongly agree,5,
+R00788,MED211,2024-25,2025-05-12,Agree,Neutral,4,Strongly agree,4,5,
+R00789,MED211,2024-25,2025-04-25,Neutral,Agree,Neutral,Neutral,Strongly agree,4,Felt burnt out by the end of the rotation.
+R00790,MED211,2024-25,2025-05-08,Strongly agree,Agree,Neutral,Strongly agree,Strongly agree,4,
+R00791,MED211,2024-25,2025-05-13,Agree,Disagree,Agree,Agree,N/A,3,
+R00792,MED211,2024-25,2025-05-02,4,Neutral,N/A,4,Agree,4,
+R00793,MED211,2024-25,2025-05-10,Neutral,Agree,N/A,Agree,Strongly agree,5,
+R00794,MED211,2024-25,2025-05-14,Strongly agree,Agree,Neutral,Agree,Strongly agree,3,Scheduling was clear and organised.
+R00795,MED211,2024-25,2025-05-01,Agree,Neutral,Agree,Strongly agree,Neutral,4,Simulation sessions built my confidence.
+R00796,MED211,2024-25,2025-04-25,Neutral,Agree,N/A,Agree,5,4,Simulation sessions built my confidence.
+R00797,MED211,2024-25,2025-05-08,Agree,Strongly agree,3,Agree,Neutral,5,
+R00798,MED211,2024-25,2025-05-08,4,Agree,Neutral,Agree,Strongly agree,3,Elders' teachings made this the most meaningful course.
+R00799,MED211,2024-25,2025-05-03,Agree,3,Strongly agree,Agree,Strongly agree,4,Timetable changes were announced at short notice.
+R00800,MED211,2024-25,2025-05-06,Neutral,Agree,Agree,Strongly agree,Agree,5,Simulation sessions built my confidence.
+R00801,MED211,2024-25,2025-04-28,Neutral,4,Agree,Strongly agree,Neutral,4,
+R00802,MED211,2024-25,2025-05-05,Agree,Neutral,Agree,Neutral,Neutral,3,Great preceptors who let us practise skills.
+R00803,MED211,2024-25,2025-04-30,Strongly agree,Strongly agree,Agree,Strongly agree,5,5,Great preceptors who let us practise skills.
+R00804,MED211,2024-25,2025-05-13,Agree,Agree,Strongly agree,Agree,3,5,Elders' teachings made this the most meaningful course.
+R00805,MED211,2024-25,2025-05-08,Agree,4,Neutral,Agree,4,4,Timetable changes were announced at short notice.
+R00806,MED211,2024-25,2025-04-30,Strongly agree,Agree,Disagree,5,Agree,5,
+R00807,MED211,2024-25,2025-05-11,Neutral,Agree,Agree,Strongly agree,Agree,5,
+R00808,MED211,2024-25,2025-04-26,Agree,Agree,3,Strongly agree,Agree,3,
+R00809,MED211,2024-25,2025-04-25,3,Agree,Neutral,Strongly agree,Strongly agree,5,
+R00810,MED211,2024-25,2025-04-27,Strongly agree,4,Neutral,Strongly agree,Strongly agree,2,
+R00811,MED211,2024-25,2025-05-03,Agree,3,Neutral,3,4,4,Not enough patient contact on some rotations.
+R00812,MED211,2024-25,2025-04-30,Agree,Agree,Agree,Strongly agree,Strongly agree,5,Exam feedback arrived too late to help before the next block.
+R00813,MED211,2024-25,2025-04-30,Agree,Strongly agree,4,Agree,5,4,
+R00814,MED211,2024-25,2025-05-01,Strongly agree,Agree,Disagree,Neutral,Strongly agree,4,
+R00815,MED211,2024-25,2025-05-02,Strongly agree,Agree,Neutral,Neutral,Agree,5,
+R00816,MED211,2024-25,2025-05-06,5,Agree,4,Strongly agree,Strongly agree,4,
+R00817,MED211,2024-25,2025-05-05,Neutral,Strongly agree,Neutral,Strongly agree,Agree,4,
+R00818,MED211,2024-25,2025-05-10,Neutral,Agree,Agree,Neutral,Agree,3,
+R00819,MED211,2024-25,2025-04-30,Agree,Agree,2,Agree,5,5,
+R00820,MED211,2024-25,2025-05-10,Agree,3,Strongly agree,Strongly agree,Strongly agree,4,
+R00821,MED211,2024-25,2025-04-27,Agree,Agree,Neutral,Neutral,3,5,Timetable changes were announced at short notice.
+R00822,MED211,2024-25,2025-04-27,4,Agree,Strongly agree,Strongly agree,4,4,
+R00823,MED211,2024-25,2025-05-13,4,N/A,Neutral,Strongly agree,Neutral,5,
+R00824,MED211,2024-25,2025-05-06,Strongly agree,3,4,3,Strongly agree,5,
+R00825,MED211,2024-25,2025-04-25,Strongly agree,Neutral,Agree,Strongly agree,Agree,4,
+R00826,MED221,2023-24,2023-12-22,Agree,Agree,Neutral,Agree,Strongly agree,5,Elders' teachings made this the most meaningful course.
+R00827,MED221,2023-24,2023-12-30,Strongly agree,Strongly agree,Agree,Agree,Agree,4,
+R00828,MED221,2023-24,2023-12-15,Strongly agree,Disagree,Neutral,Strongly agree,5,4,
+R00829,MED221,2023-24,2023-12-29,Neutral,Neutral,Agree,Strongly agree,4,4,Lecturers were engaging and well prepared.
+R00830,MED221,2023-24,2024-01-03,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,3,I learned a lot about cultural safety and humility.
+R00831,MED221,2023-24,2024-01-01,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,5,Some lectures were rushed and hard to follow.
+R00832,MED221,2023-24,2023-12-19,Agree,3,3,Strongly agree,Agree,4,Small-group tutors explained difficult concepts clearly.
+R00833,MED221,2023-24,2023-12-29,5,Strongly agree,Strongly agree,N/A,Strongly agree,4,
+R00834,MED221,2023-24,2023-12-15,Agree,4,Strongly agree,Neutral,Agree,5,I learned a lot about cultural safety and humility.
+R00835,MED221,2023-24,2023-12-30,Neutral,Neutral,N/A,Strongly agree,Agree,5,Some lectures were rushed and hard to follow.
+R00836,MED221,2023-24,2023-12-26,Neutral,Agree,Agree,Neutral,Agree,4,"Excellent teaching, best course so far."
+R00837,MED221,2023-24,2024-01-01,Agree,Agree,Strongly agree,4,5,4,"Excellent teaching, best course so far."
+R00838,MED221,2023-24,2023-12-15,4,Agree,Agree,Neutral,5,4,
+R00839,MED221,2023-24,2023-12-26,Strongly agree,Strongly agree,Strongly agree,Agree,Strongly agree,5,Would value more community-led sessions.
+R00840,MED221,2023-24,2023-12-19,Agree,Agree,Strongly agree,Agree,Strongly agree,4,
+R00841,MED221,2023-24,2023-12-16,Agree,Agree,Agree,Agree,Agree,5,Some lectures were rushed and hard to follow.
+R00842,MED221,2023-24,2023-12-15,Agree,Agree,Strongly agree,Neutral,Strongly agree,5,"Excellent teaching, best course so far."
+R00843,MED221,2023-24,2023-12-17,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,5,
+R00844,MED221,2023-24,2023-12-15,Strongly agree,Agree,5,Strongly agree,Strongly agree,4,
+R00845,MED221,2023-24,2023-12-18,Agree,4,Neutral,Agree,5,4,
+R00846,MED221,2023-24,2023-12-28,Strongly agree,4,Agree,Neutral,2,4,
+R00847,MED221,2023-24,2023-12-28,Strongly agree,Neutral,5,Agree,Strongly agree,4,
+R00848,MED221,2023-24,2023-12-24,Strongly agree,Neutral,Agree,Strongly agree,N/A,3,
+R00849,MED221,2023-24,2023-12-22,Strongly agree,Strongly agree,Agree,Strongly agree,Agree,3,
+R00850,MED221,2023-24,2023-12-19,Agree,Strongly agree,Agree,Neutral,Neutral,4,
+R00851,MED221,2023-24,2024-01-01,4,Agree,Agree,Strongly agree,Strongly agree,5,"Excellent teaching, best course so far."
+R00852,MED221,2023-24,2023-12-24,5,Agree,4,4,5,4,
+R00853,MED221,2023-24,2023-12-24,Agree,Agree,Strongly agree,Neutral,4,5,
+R00854,MED221,2023-24,2023-12-22,Agree,Neutral,Agree,Strongly agree,Agree,5,
+R00855,MED221,2023-24,2023-12-21,Strongly agree,Agree,4,Agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00856,MED221,2023-24,2023-12-31,Neutral,Neutral,Strongly agree,Strongly agree,Strongly agree,4,
+R00857,MED221,2023-24,2023-12-23,5,Neutral,Strongly agree,Agree,Strongly agree,5,
+R00858,MED221,2023-24,2024-01-02,Agree,Neutral,Strongly agree,Strongly agree,N/A,4,Some lectures were rushed and hard to follow.
+R00859,MED221,2023-24,2023-12-30,Agree,Agree,Agree,Strongly agree,Disagree,5,Some lectures were rushed and hard to follow.
+R00860,MED221,2023-24,2024-01-01,Agree,Neutral,4,Agree,Strongly agree,3,I learned a lot about cultural safety and humility.
+R00861,MED221,2023-24,2024-01-03,Agree,Agree,Strongly agree,4,5,5,Lecturers were engaging and well prepared.
+R00862,MED221,2023-24,2023-12-26,Strongly agree,3,Neutral,Agree,Strongly agree,5,
+R00863,MED221,2023-24,2023-12-31,Agree,Neutral,5,Strongly agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00864,MED221,2023-24,2023-12-20,Strongly agree,Agree,Neutral,Agree,Strongly agree,4,
+R00865,MED221,2023-24,2023-12-24,Strongly agree,Neutral,Neutral,Strongly agree,Strongly agree,3,Elders' teachings made this the most meaningful course.
+R00866,MED221,2023-24,2023-12-26,Neutral,Agree,Agree,Strongly agree,Agree,5,
+R00867,MED221,2023-24,2023-12-18,5,Agree,Agree,Neutral,Strongly agree,3,
+R00868,MED221,2023-24,2024-01-02,Strongly agree,Strongly agree,Agree,5,Agree,5,
+R00869,MED221,2023-24,2023-12-29,Neutral,N/A,Agree,Agree,Agree,5,
+R00870,MED221,2023-24,2023-12-24,N/A,Agree,Agree,Agree,Strongly agree,4,
+R00871,MED221,2023-24,2023-12-18,Strongly agree,Strongly agree,4,4,4,3,"Excellent teaching, best course so far."
+R00872,MED221,2023-24,2023-12-17,Strongly agree,Agree,Strongly agree,3,Agree,4,
+R00873,MED221,2023-24,2023-12-19,Agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00874,MED221,2023-24,2024-01-02,3,Strongly agree,Neutral,Strongly agree,Agree,3,The course felt respectful and safe to speak in.
+R00875,MED221,2023-24,2023-12-26,Strongly agree,Agree,Neutral,Agree,Strongly agree,3,
+R00876,MED221,2023-24,2023-12-22,Agree,Agree,Strongly agree,5,Strongly agree,4,Exam schedule clashed with rotation shifts.
+R00877,MED221,2023-24,2024-01-03,Strongly agree,Strongly agree,Neutral,Strongly agree,5,3,
+R00878,MED221,2023-24,2024-01-03,Strongly agree,Strongly agree,Agree,Strongly agree,Agree,4,
+R00879,MED221,2023-24,2023-12-19,Strongly agree,Neutral,3,Strongly agree,Strongly agree,3,I learned a lot about cultural safety and humility.
+R00880,MED221,2023-24,2023-12-20,Strongly agree,Agree,Agree,3,Agree,5,Would value more community-led sessions.
+R00881,MED221,2023-24,2023-12-16,Neutral,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00882,MED221,2023-24,2023-12-26,Agree,Disagree,Agree,4,Strongly agree,4,
+R00883,MED221,2023-24,2024-01-02,5,Agree,Agree,Agree,Strongly agree,4,Some lectures were rushed and hard to follow.
+R00884,MED221,2023-24,2023-12-17,Agree,Agree,Agree,Strongly agree,Strongly agree,3,
+R00885,MED221,2023-24,2023-12-29,N/A,5,Agree,5,Agree,3,
+R00886,MED221,2023-24,2023-12-25,4,4,Agree,Agree,Strongly agree,5,
+R00887,MED221,2023-24,2023-12-21,4,Strongly agree,Neutral,Agree,4,3,The course felt respectful and safe to speak in.
+R00888,MED221,2023-24,2023-12-26,Disagree,Agree,3,Agree,Agree,4,Some lectures were rushed and hard to follow.
+R00889,MED221,2023-24,2023-12-25,Agree,Strongly agree,5,Agree,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R00890,MED221,2023-24,2023-12-25,3,4,Neutral,Agree,Neutral,4,
+R00891,MED221,2023-24,2023-12-30,Agree,Neutral,Agree,Agree,Strongly agree,4,Would value more community-led sessions.
+R00892,MED221,2023-24,2023-12-27,Strongly agree,Agree,Agree,5,Agree,4,Workload felt balanced this year.
+R00893,MED221,2023-24,2023-12-24,Neutral,Strongly agree,Strongly agree,Neutral,3,4,
+R00894,MED221,2023-24,2023-12-16,Strongly agree,N/A,Agree,5,N/A,4,Some lectures were rushed and hard to follow.
+R00895,MED221,2023-24,2023-12-19,4,Agree,Strongly agree,Agree,Neutral,5,
+R00896,MED221,2023-24,2023-12-25,Strongly agree,4,Neutral,Neutral,Strongly agree,4,
+R00897,MED221,2023-24,2023-12-18,Strongly agree,Neutral,Agree,Agree,Agree,4,
+R00898,MED221,2023-24,2023-12-31,Strongly agree,Agree,Agree,5,Agree,5,Lecturers were engaging and well prepared.
+R00899,MED221,2023-24,2023-12-21,Strongly agree,Agree,Neutral,Agree,Strongly agree,5,
+R00900,MED221,2023-24,2023-12-31,Agree,5,Neutral,Agree,N/A,4,I learned a lot about cultural safety and humility.
+R00901,MED221,2023-24,2024-01-02,Neutral,Agree,3,Strongly agree,Strongly agree,4,
+R00902,MED221,2023-24,2023-12-15,5,Neutral,Agree,Agree,Strongly agree,5,Some lectures were rushed and hard to follow.
+R00903,MED221,2023-24,2023-12-20,Agree,N/A,Disagree,Agree,Agree,3,
+R00904,MED221,2023-24,2023-12-29,Strongly agree,Agree,Agree,Agree,Strongly agree,3,Lecturers were engaging and well prepared.
+R00905,MED221,2023-24,2023-12-26,Strongly agree,Neutral,4,Neutral,Agree,5,I learned a lot about cultural safety and humility.
+R00906,MED221,2023-24,2023-12-22,3,Agree,4,Strongly agree,Neutral,5,I learned a lot about cultural safety and humility.
+R00907,MED221,2023-24,2023-12-29,5,Neutral,Neutral,Strongly agree,5,4,Some lectures were rushed and hard to follow.
+R00908,MED221,2023-24,2023-12-18,Disagree,4,N/A,N/A,5,4,Elders' teachings made this the most meaningful course.
+R00909,MED221,2023-24,2023-12-15,5,Strongly agree,Neutral,3,Neutral,5,Would value more community-led sessions.
+R00910,MED221,2023-24,2023-12-23,Strongly agree,Disagree,Neutral,Strongly agree,Agree,4,
+R00911,MED221,2023-24,2023-12-24,5,Strongly agree,Agree,Neutral,5,5,The workload in this block was overwhelming.
+R00912,MED221,2023-24,2024-01-01,Agree,Agree,Strongly agree,5,5,5,Lecturers were engaging and well prepared.
+R00913,MED221,2023-24,2023-12-21,Neutral,Strongly agree,N/A,Neutral,N/A,5,
+R00914,MED221,2024-25,2024-12-21,5,Strongly agree,Agree,5,Strongly agree,3,"Excellent teaching, best course so far."
+R00915,MED221,2024-25,2024-12-21,Neutral,Agree,5,Strongly agree,Strongly agree,5,I learned a lot about cultural safety and humility.
+R00916,MED221,2024-25,2024-12-17,Strongly agree,Strongly agree,Agree,4,Strongly agree,4,
+R00917,MED221,2024-25,2024-12-20,Agree,5,Strongly agree,Strongly agree,Strongly agree,5,Some lectures were rushed and hard to follow.
+R00918,MED221,2024-25,2024-12-28,4,Strongly agree,Neutral,Strongly agree,Agree,5,Lecturers were engaging and well prepared.
+R00919,MED221,2024-25,2024-12-26,N/A,Agree,Strongly agree,Agree,Agree,5,
+R00920,MED221,2024-25,2025-01-02,Strongly agree,5,Strongly agree,3,4,5,Would value more community-led sessions.
+R00921,MED221,2024-25,2024-12-16,Neutral,Neutral,Strongly agree,Strongly agree,4,4,
+R00922,MED221,2024-25,2024-12-20,5,Agree,Neutral,4,Strongly agree,3,
+R00923,MED221,2024-25,2024-12-18,Strongly agree,Agree,Agree,Strongly agree,4,3,
+R00924,MED221,2024-25,2024-12-17,Strongly agree,Neutral,Agree,N/A,Neutral,5,Elders' teachings made this the most meaningful course.
+R00925,MED221,2024-25,2024-12-20,5,Agree,Neutral,Strongly agree,Agree,4,Some lectures were rushed and hard to follow.
+R00926,MED221,2024-25,2024-12-20,Neutral,Disagree,Agree,Neutral,Strongly agree,5,
+R00927,MED221,2024-25,2024-12-30,Strongly agree,Neutral,Agree,Strongly agree,Strongly agree,4,
+R00928,MED221,2024-25,2024-12-17,Strongly agree,Agree,4,Neutral,5,5,
+R00929,MED221,2024-25,2025-01-02,Strongly agree,Agree,Strongly agree,Agree,Agree,5,
+R00930,MED221,2024-25,2024-12-27,Neutral,Neutral,Neutral,Agree,Agree,5,
+R00931,MED221,2024-25,2025-01-01,Strongly agree,Neutral,Neutral,Agree,Strongly agree,4,The course felt respectful and safe to speak in.
+R00932,MED221,2024-25,2024-12-16,Agree,N/A,Strongly agree,4,Strongly agree,5,
+R00933,MED221,2024-25,2024-12-29,4,Agree,Agree,Strongly agree,Strongly agree,5,The workload in this block was overwhelming.
+R00934,MED221,2024-25,2024-12-18,4,N/A,4,Strongly agree,Agree,4,
+R00935,MED221,2024-25,2024-12-17,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00936,MED221,2024-25,2024-12-22,Agree,Strongly agree,Disagree,Agree,Agree,5,
+R00937,MED221,2024-25,2025-01-01,3,Agree,Strongly agree,Strongly agree,Strongly agree,4,
+R00938,MED221,2024-25,2024-12-15,Agree,Strongly agree,3,Neutral,Strongly agree,4,
+R00939,MED221,2024-25,2024-12-20,5,Strongly agree,Neutral,Agree,Strongly agree,4,"Excellent teaching, best course so far."
+R00940,MED221,2024-25,2024-12-31,Agree,Neutral,Agree,Strongly agree,N/A,5,
+R00941,MED221,2024-25,2024-12-28,Strongly agree,Strongly agree,Agree,4,5,4,Small-group tutors explained difficult concepts clearly.
+R00942,MED221,2024-25,2024-12-15,Agree,Agree,Strongly agree,Strongly agree,Strongly agree,4,Lecturers were engaging and well prepared.
+R00943,MED221,2024-25,2024-12-16,4,Neutral,Strongly agree,Agree,Agree,5,Lecturers were engaging and well prepared.
+R00944,MED221,2024-25,2025-01-01,4,Neutral,Agree,Disagree,Strongly agree,3,Would value more community-led sessions.
+R00945,MED221,2024-25,2024-12-28,Agree,Agree,2,5,Neutral,4,
+R00946,MED221,2024-25,2024-12-25,Agree,2,3,Strongly agree,Strongly agree,4,
+R00947,MED221,2024-25,2024-12-25,4,Neutral,3,4,Agree,4,
+R00948,MED221,2024-25,2024-12-27,N/A,Agree,Agree,Strongly agree,Strongly agree,5,Exam feedback arrived too late to help before the next block.
+R00949,MED221,2024-25,2024-12-26,Strongly agree,Neutral,5,Agree,5,5,
+R00950,MED221,2024-25,2024-12-19,Strongly agree,Agree,Neutral,5,Strongly agree,4,
+R00951,MED221,2024-25,2024-12-31,Neutral,Neutral,Strongly agree,Neutral,Neutral,3,
+R00952,MED221,2024-25,2024-12-28,3,Agree,Neutral,Strongly agree,4,3,
+R00953,MED221,2024-25,2024-12-22,Agree,Strongly agree,Neutral,Strongly agree,Strongly agree,3,
+R00954,MED221,2024-25,2024-12-27,Strongly agree,Strongly agree,Agree,Strongly agree,5,5,Would value more community-led sessions.
+R00955,MED221,2024-25,2024-12-22,Agree,N/A,Neutral,Strongly agree,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R00956,MED221,2024-25,2024-12-18,Agree,Neutral,5,Strongly agree,Neutral,5,
+R00957,MED221,2024-25,2024-12-25,4,Agree,Neutral,Strongly agree,Agree,4,
+R00958,MED221,2024-25,2024-12-15,Strongly agree,Neutral,Agree,4,Agree,3,Lecturers were engaging and well prepared.
+R00959,MED221,2024-25,2024-12-31,5,4,Agree,Agree,Agree,5,
+R00960,MED221,2024-25,2024-12-17,Strongly agree,Strongly agree,Strongly agree,4,Strongly agree,4,
+R00961,MED221,2024-25,2024-12-21,Agree,Agree,Strongly agree,5,Agree,4,
+R00962,MED221,2024-25,2025-01-01,Agree,Agree,Neutral,Neutral,Strongly agree,5,
+R00963,MED221,2024-25,2024-12-31,Agree,Strongly agree,Neutral,Neutral,Strongly agree,5,Elders' teachings made this the most meaningful course.
+R00964,MED221,2024-25,2024-12-19,Agree,N/A,Agree,Agree,Agree,5,
+R00965,MED221,2024-25,2024-12-22,Agree,Strongly agree,Strongly agree,Neutral,Agree,3,I learned a lot about cultural safety and humility.
+R00966,MED221,2024-25,2024-12-21,Neutral,Neutral,Neutral,Strongly agree,5,5,
+R00967,MED221,2024-25,2024-12-16,Strongly agree,Strongly agree,Strongly agree,4,Agree,5,Some lectures were rushed and hard to follow.
+R00968,MED221,2024-25,2025-01-03,Agree,Neutral,Agree,Strongly agree,5,4,
+R00969,MED221,2024-25,2024-12-15,Strongly agree,Agree,Strongly agree,3,Neutral,5,Elders' teachings made this the most meaningful course.
+R00970,MED221,2024-25,2024-12-30,Strongly agree,Neutral,Agree,5,5,3,
+R00971,MED221,2024-25,2024-12-26,Strongly agree,Strongly agree,Agree,Agree,Strongly agree,4,Small-group tutors explained difficult concepts clearly.
+R00972,MED221,2024-25,2024-12-24,Agree,Neutral,Agree,N/A,Strongly agree,5,Would value more community-led sessions.
+R00973,MED221,2024-25,2024-12-30,Neutral,Strongly agree,Neutral,Strongly agree,4,5,
+R00974,MED221,2024-25,2024-12-24,Agree,Agree,Neutral,Strongly agree,Agree,4,"Excellent teaching, best course so far."
+R00975,MED221,2024-25,2024-12-21,Neutral,Agree,Strongly agree,Strongly agree,5,5,
+R00976,MED221,2024-25,2024-12-19,4,Strongly agree,Agree,Agree,Agree,3,Would value more community-led sessions.
+R00977,MED221,2024-25,2024-12-19,Strongly agree,Agree,Agree,Agree,Strongly agree,5,
+R00978,MED221,2024-25,2024-12-21,2,Strongly agree,Strongly agree,N/A,Strongly agree,3,
+R00979,MED221,2024-25,2025-01-03,5,Disagree,Neutral,Strongly agree,Strongly agree,5,Elders' teachings made this the most meaningful course.
+R00980,MED221,2024-25,2025-01-03,Agree,4,Neutral,Neutral,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R00981,MED221,2024-25,2024-12-18,3,Agree,Neutral,Agree,Agree,4,
+R00982,MED221,2024-25,2024-12-28,N/A,Neutral,Agree,5,Strongly agree,4,
+R00983,MED221,2024-25,2025-01-01,Neutral,Strongly agree,Agree,Neutral,Strongly agree,3,
+R00984,MED221,2024-25,2024-12-25,Neutral,Strongly agree,Strongly agree,Strongly agree,Strongly agree,3,
+R00985,MED221,2024-25,2024-12-21,Strongly agree,Strongly agree,Agree,Strongly agree,Agree,5,"Excellent teaching, best course so far."
+R00986,MED221,2024-25,2024-12-27,Strongly agree,Strongly agree,Agree,Strongly agree,Agree,5,
+R00987,MED221,2024-25,2024-12-19,Agree,Agree,Strongly agree,Strongly agree,Strongly agree,5,
+R00988,MED221,2024-25,2025-01-01,4,Strongly agree,Agree,Strongly agree,Strongly agree,5,
+R00989,MED221,2024-25,2024-12-19,Agree,Agree,Agree,Agree,5,5,
+R00990,MED221,2024-25,2025-01-03,Agree,4,Neutral,Agree,Strongly agree,5,Would value more community-led sessions.
+R00991,MED221,2024-25,2025-01-01,Strongly agree,4,Agree,Strongly agree,Strongly agree,3,Would value more community-led sessions.
+R00992,MED221,2024-25,2024-12-31,Strongly agree,Agree,Agree,3,Strongly agree,4,Long hours affected my wellbeing and sleep.
+R00993,MED221,2024-25,2024-12-30,Strongly agree,Agree,5,Agree,Agree,4,
+R00994,MED221,2024-25,2024-12-23,Strongly agree,2,Neutral,Agree,Strongly agree,4,
+R00995,MED221,2024-25,2024-12-27,4,Strongly agree,3,Strongly agree,Strongly agree,5,
+R00996,MED221,2025-26,2025-12-28,Strongly agree,Agree,Neutral,Agree,N/A,5,Some lectures were rushed and hard to follow.
+R00997,MED221,2025-26,2025-12-22,Agree,4,Strongly agree,Neutral,4,4,Elders' teachings made this the most meaningful course.
+R00998,MED221,2025-26,2025-12-23,Agree,Strongly agree,Strongly agree,Agree,Agree,4,
+R00999,MED221,2025-26,2025-12-29,Strongly agree,2,Strongly agree,5,5,5,
+R01000,MED221,2025-26,2025-12-30,4,4,Strongly agree,Strongly agree,4,5,
+R01001,MED221,2025-26,2025-12-19,Strongly agree,Agree,Agree,Strongly agree,Agree,5,
+R01002,MED221,2025-26,2026-01-01,Strongly agree,Strongly agree,Agree,4,3,5,
+R01003,MED221,2025-26,2025-12-30,Strongly agree,Neutral,N/A,Agree,Agree,3,Elders' teachings made this the most meaningful course.
+R01004,MED221,2025-26,2025-12-17,Agree,Disagree,Agree,Strongly agree,Strongly agree,4,
+R01005,MED221,2025-26,2025-12-20,Agree,Agree,Strongly agree,Agree,Strongly agree,4,The course felt respectful and safe to speak in.
+R01006,MED221,2025-26,2025-12-27,Strongly agree,Neutral,Neutral,5,N/A,4,I learned a lot about cultural safety and humility.
+R01007,MED221,2025-26,2025-12-23,Agree,Disagree,Agree,5,Strongly agree,2,The course felt respectful and safe to speak in.
+R01008,MED221,2025-26,2025-12-18,Agree,Agree,Agree,Agree,Strongly agree,5,Lecturers were engaging and well prepared.
+R01009,MED221,2025-26,2025-12-15,Strongly agree,Strongly agree,Strongly agree,Strongly agree,Strongly agree,4,
+R01010,MED221,2025-26,2025-12-18,Agree,N/A,Strongly agree,5,Agree,3,I learned a lot about cultural safety and humility.
+R01011,MED221,2025-26,2025-12-15,N/A,Neutral,Strongly agree,Agree,Strongly agree,4,
+R01012,MED221,2025-26,2025-12-25,Strongly agree,Strongly agree,Strongly agree,5,Agree,4,I learned a lot about cultural safety and humility.
+R01013,MED221,2025-26,2026-01-01,Strongly agree,Agree,Neutral,Neutral,Strongly agree,5,Small-group tutors explained difficult concepts clearly.
+R01014,MED221,2025-26,2025-12-27,4,Neutral,4,Strongly agree,Strongly agree,4,
+R01015,MED221,2025-26,2025-12-31,Neutral,Agree,Strongly agree,Strongly agree,Strongly agree,5,
+R01016,MED221,2025-26,2025-12-30,Agree,Disagree,3,Agree,Agree,4,
+R01017,MED221,2025-26,2025-12-25,Agree,Neutral,Neutral,Strongly agree,Agree,5,
+R01018,MED221,2025-26,2025-12-30,4,Neutral,Strongly agree,Strongly agree,4,3,
+R01019,MED221,2025-26,2025-12-15,Agree,Agree,Strongly agree,4,Agree,5,
+R01020,MED221,2025-26,2025-12-19,Agree,Agree,Agree,Agree,Strongly agree,4,Some lectures were rushed and hard to follow.
+R01021,MED221,2025-26,2025-12-26,Strongly agree,Neutral,4,Agree,Strongly agree,4,The course felt respectful and safe to speak in.
+R01022,MED221,2025-26,2025-12-21,Strongly agree,Strongly agree,Agree,5,Agree,4,Lecturers were engaging and well prepared.
+R01023,MED221,2025-26,2026-01-01,Strongly agree,4,Strongly agree,Agree,Strongly agree,4,Some lectures were rushed and hard to follow.
+R01024,MED221,2025-26,2025-12-19,5,N/A,Agree,Strongly agree,Agree,4,
+R01025,MED221,2025-26,2025-12-24,Agree,Neutral,5,Strongly agree,Agree,4,
+R01026,MED221,2025-26,2026-01-02,Agree,Strongly agree,Neutral,Agree,Strongly agree,5,
+R01027,MED221,2025-26,2025-12-16,Strongly agree,Agree,Neutral,Strongly agree,5,2,Some lectures were rushed and hard to follow.
+R01028,MED221,2025-26,2025-12-15,Neutral,Neutral,4,Agree,Neutral,5,
+R01029,MED221,2025-26,2025-12-29,4,5,Strongly agree,Strongly agree,Strongly agree,5,
+R01030,MED221,2025-26,2025-12-25,Neutral,Strongly agree,Strongly agree,Strongly agree,Strongly agree,5,
+R01031,MED221,2025-26,2025-12-22,Agree,Neutral,5,5,Agree,5,
+R01032,MED221,2025-26,2025-12-24,Agree,Agree,Agree,Strongly agree,Agree,5,
+R01033,MED221,2025-26,2025-12-26,Neutral,5,Agree,N/A,Strongly agree,4,Elders' teachings made this the most meaningful course.
+R01034,MED221,2025-26,2025-12-16,3,Agree,Strongly agree,Agree,Agree,5,Would value more community-led sessions.
+R01035,MED221,2025-26,2025-12-24,Strongly agree,Agree,Neutral,Strongly agree,Neutral,5,
+R01036,MED221,2025-26,2025-12-25,Agree,Strongly agree,4,3,Agree,5,
+R01037,MED221,2025-26,2025-12-15,Strongly agree,Agree,5,Agree,Strongly agree,5,Elders' teachings made this the most meaningful course.
+R01038,MED221,2025-26,2025-12-15,Agree,3,Strongly agree,Agree,Strongly agree,5,
+R01039,MED221,2025-26,2025-12-21,Agree,Neutral,Agree,Strongly agree,Agree,5,Lecturers were engaging and well prepared.
+R01040,MED221,2025-26,2026-01-03,Neutral,Agree,Strongly agree,N/A,Strongly agree,4,
+R01041,MED221,2025-26,2025-12-15,4,5,Strongly agree,2,N/A,4,
+R01042,MED221,2025-26,2025-12-21,Agree,Agree,Neutral,4,Strongly agree,3,Lecturers were engaging and well prepared.
+R01043,MED221,2025-26,2025-12-26,Agree,4,Agree,Neutral,Strongly agree,5,Timetable changes were announced at short notice.
+R01044,MED221,2025-26,2025-12-16,Strongly agree,Neutral,Disagree,Agree,Strongly agree,5,
+R01045,MED221,2025-26,2025-12-18,Agree,Neutral,Neutral,Agree,Agree,5,
+R01046,MED221,2025-26,2025-12-27,Agree,Agree,N/A,Strongly agree,Strongly agree,5,
+R01047,MED221,2025-26,2026-01-01,Strongly agree,Agree,4,Agree,Strongly agree,4,
+R01048,MED221,2025-26,2025-12-20,Agree,Neutral,Agree,Neutral,N/A,5,More hands-on clinical exposure please.
+R01049,MED221,2025-26,2025-12-22,Neutral,Agree,Neutral,Agree,Strongly agree,5,Elders' teachings made this the most meaningful course.
+R01050,MED221,2025-26,2025-12-29,Neutral,Agree,Agree,Strongly agree,Agree,4,"Excellent teaching, best course so far."
+R01051,MED221,2025-26,2025-12-28,Strongly agree,4,5,Neutral,Agree,4,"Excellent teaching, best course so far."
+R01052,MED221,2025-26,2025-12-18,N/A,Agree,Agree,Strongly agree,Agree,4,
+R01053,MED221,2025-26,2026-01-03,Agree,Agree,5,Strongly agree,Strongly agree,4,
+R01054,MED221,2025-26,2025-12-22,Agree,Neutral,Agree,Agree,Neutral,3,We waited over four weeks for marks and comments.
+R01055,MED221,2025-26,2025-12-23,Agree,4,Strongly agree,Strongly agree,3,5,
+R01056,MED221,2025-26,2026-01-02,Strongly agree,Strongly agree,Neutral,5,Strongly agree,3,Small-group tutors explained difficult concepts clearly.
+R01057,MED221,2025-26,2025-12-27,5,Neutral,Neutral,Neutral,Strongly agree,5,
+R01058,MED221,2025-26,2026-01-01,Strongly agree,Neutral,Agree,N/A,Strongly agree,5,Lecturers were engaging and well prepared.
+R01059,MED221,2025-26,2025-12-15,Strongly agree,Agree,Strongly agree,N/A,Agree,4,Feedback on practice questions was really useful.
+R01060,MED221,2025-26,2025-12-15,Agree,N/A,Agree,Strongly agree,Strongly agree,5,Some lectures were rushed and hard to follow.
+R01061,MED221,2025-26,2026-01-02,Agree,Neutral,Neutral,Agree,Strongly agree,5,"Excellent teaching, best course so far."
+R01062,MED221,2025-26,2025-12-19,Strongly agree,Agree,3,Agree,Agree,5,
+R01063,MED221,2025-26,2025-12-17,Strongly agree,Strongly agree,Strongly agree,Agree,Strongly agree,4,
+R01064,MED301,2024-25,2025-05-02,Neutral,3,Strongly agree,Strongly agree,Neutral,4,Simulation sessions built my confidence.
+R01065,MED301,2024-25,2025-05-10,Disagree,4,Neutral,Agree,Agree,4,
+R01066,MED301,2024-25,2025-05-11,Strongly agree,4,3,Agree,Neutral,4,
+R01067,MED301,2024-25,2025-05-08,Strongly agree,Neutral,Neutral,Strongly agree,Agree,5,
+R01068,MED301,2024-25,2025-05-04,Agree,Agree,Agree,Neutral,Strongly agree,5,
+R01069,MED301,2024-25,2025-05-10,Neutral,N/A,Agree,Neutral,Neutral,5,
+R01070,MED301,2024-25,2025-05-05,Strongly agree,Neutral,Agree,Agree,Neutral,4,
+R01071,MED301,2024-25,2025-04-25,Strongly agree,Neutral,4,Strongly agree,Strongly agree,3,
+R01072,MED301,2024-25,2025-05-12,Neutral,Neutral,Neutral,Neutral,Agree,3,
+R01073,MED301,2024-25,2025-05-07,Strongly agree,Neutral,Neutral,N/A,Strongly agree,4,Heavy reading load on top of clinical shifts.
+R01074,MED301,2024-25,2025-04-28,Strongly agree,Agree,Strongly disagree,2,4,4,Long hours affected my wellbeing and sleep.
+R01075,MED301,2024-25,2025-05-10,Strongly agree,Disagree,Agree,Strongly agree,5,2,
+R01076,MED301,2024-25,2025-05-13,Agree,Agree,Neutral,Strongly agree,Agree,3,Great preceptors who let us practise skills.
+R01077,MED301,2024-25,2025-04-28,4,Neutral,3,4,Agree,4,
+R01078,MED301,2024-25,2025-05-01,Neutral,4,Neutral,5,3,3,Workload felt balanced this year.
+R01079,MED301,2024-25,2025-05-05,Agree,Neutral,Neutral,3,Agree,4,
+R01080,MED301,2024-25,2025-05-12,Neutral,Neutral,Agree,4,Neutral,3,
+R01081,MED301,2024-25,2025-05-04,Strongly agree,Neutral,Agree,Strongly agree,Strongly agree,4,Workload felt balanced this year.
+R01082,MED301,2024-25,2025-05-03,Strongly agree,3,Agree,Neutral,Agree,5,Simulation sessions built my confidence.
+R01083,MED301,2024-25,2025-05-09,Neutral,Strongly agree,1,Strongly agree,Neutral,2,
+R01084,MED301,2024-25,2025-05-11,N/A,2,Agree,Agree,Agree,5,
+R01085,MED301,2024-25,2025-05-14,Agree,Disagree,Disagree,Neutral,Neutral,5,
+R01086,MED301,2024-25,2025-05-02,Agree,Strongly agree,Neutral,Agree,Agree,4,Felt burnt out by the end of the rotation.
+R01087,MED301,2024-25,2025-05-04,Agree,Neutral,Disagree,Agree,Strongly agree,4,Too much content for the time available.
+R01088,MED301,2024-25,2025-05-05,Strongly agree,Neutral,Agree,Strongly agree,Strongly agree,5,
+R01089,MED301,2024-25,2025-05-12,Neutral,Agree,Neutral,Agree,Agree,5,Long hours affected my wellbeing and sleep.
+R01090,MED301,2024-25,2025-04-28,Agree,Strongly agree,Neutral,Neutral,Neutral,3,
+R01091,MED301,2024-25,2025-05-08,Neutral,Neutral,Neutral,Strongly agree,Strongly agree,4,
+R01092,MED301,2024-25,2025-05-14,Strongly agree,Agree,Agree,Strongly agree,Agree,4,
+R01093,MED301,2024-25,2025-05-03,Agree,Agree,Agree,Agree,Strongly agree,4,Felt burnt out by the end of the rotation.
+R01094,MED301,2024-25,2025-05-03,5,Strongly agree,Disagree,Agree,Agree,4,Small-group tutors explained difficult concepts clearly.
+R01095,MED301,2024-25,2025-05-11,Agree,Neutral,Agree,Agree,4,4,Great preceptors who let us practise skills.
+R01096,MED301,2024-25,2025-05-04,Strongly agree,Neutral,Agree,Agree,4,4,
+R01097,MED301,2024-25,2025-05-12,Strongly agree,Agree,Agree,Agree,3,5,Great preceptors who let us practise skills.
+R01098,MED301,2024-25,2025-05-13,Neutral,Strongly agree,N/A,Agree,Neutral,5,
+R01099,MED301,2024-25,2025-05-11,Agree,Disagree,5,Agree,Neutral,4,Heavy reading load on top of clinical shifts.
+R01100,MED301,2024-25,2025-05-13,Agree,Agree,Agree,Strongly agree,Agree,4,Felt burnt out by the end of the rotation.
+R01101,MED301,2024-25,2025-05-05,Agree,Neutral,Agree,Strongly agree,4,3,Heavy reading load on top of clinical shifts.
+R01102,MED301,2024-25,2025-05-09,Strongly agree,Agree,1,Agree,4,5,
+R01103,MED301,2024-25,2025-05-06,N/A,Strongly agree,Strongly disagree,Agree,Neutral,3,
+R01104,MED301,2024-25,2025-05-06,4,Agree,3,Strongly agree,Agree,4,Too much content for the time available.
+R01105,MED301,2024-25,2025-05-01,3,Neutral,Disagree,Agree,Strongly agree,5,
+R01106,MED301,2024-25,2025-05-13,Strongly agree,Neutral,Disagree,Agree,Agree,4,
+R01107,MED301,2024-25,2025-05-03,Strongly agree,Agree,Neutral,Agree,4,4,Great preceptors who let us practise skills.
+R01108,MED301,2024-25,2025-05-01,2,Neutral,Strongly agree,Agree,Agree,3,
+R01109,MED301,2024-25,2025-04-28,Agree,3,Disagree,Disagree,Agree,4,
+R01110,MED301,2024-25,2025-05-11,Agree,Strongly disagree,Agree,Neutral,Strongly agree,4,Wellness supports were easy to access.
+R01111,MED301,2024-25,2025-05-02,Neutral,Agree,3,Agree,4,3,
+R01112,MED301,2024-25,2025-05-08,Agree,Neutral,Neutral,Agree,Agree,4,
+R01113,MED301,2024-25,2025-05-04,5,Neutral,Disagree,Neutral,Neutral,5,
+R01114,MED301,2024-25,2025-05-06,Strongly agree,Agree,2,Neutral,Agree,4,Simulation sessions built my confidence.
+R01115,MED301,2024-25,2025-04-27,Agree,4,Agree,Strongly agree,3,3,
+R01116,MED301,2024-25,2025-05-08,Neutral,Disagree,Disagree,Neutral,Neutral,5,
+R01117,MED301,2024-25,2025-05-06,Neutral,Disagree,Agree,Agree,N/A,3,
+R01118,MED301,2024-25,2025-05-08,Agree,4,4,Agree,Agree,4,Long hours affected my wellbeing and sleep.
+R01119,MED301,2024-25,2025-05-03,Neutral,Disagree,Neutral,Strongly agree,5,4,Exam feedback arrived too late to help before the next block.
+R01120,MED301,2024-25,2025-05-04,4,Disagree,Neutral,Neutral,Neutral,3,
+R01121,MED301,2024-25,2025-05-02,Agree,Agree,Neutral,Strongly agree,Neutral,5,
+R01122,MED301,2024-25,2025-05-06,Agree,N/A,Neutral,Agree,Neutral,3,Felt burnt out by the end of the rotation.
+R01123,MED301,2024-25,2025-05-05,Agree,Neutral,2,Agree,Agree,3,
+R01124,MED301,2024-25,2025-05-12,Neutral,Neutral,Disagree,2,Disagree,5,
+R01125,MED301,2024-25,2025-05-07,Neutral,Agree,Disagree,N/A,Agree,4,Wellness supports were easy to access.
+R01126,MED311,2024-25,2025-05-13,3,N/A,Neutral,Strongly agree,Strongly agree,4,Feedback on practice questions was really useful.
+R01127,MED311,2024-25,2025-04-26,Agree,Agree,Strongly agree,Agree,Agree,5,Feedback on practice questions was really useful.
+R01128,MED311,2024-25,2025-04-25,4,Agree,N/A,Strongly agree,N/A,5,
+R01129,MED311,2024-25,2025-05-02,Neutral,Neutral,4,Agree,N/A,5,
+R01130,MED311,2024-25,2025-05-04,Agree,3,Neutral,Agree,Strongly agree,4,
+R01131,MED311,2024-25,2025-04-29,5,Agree,Agree,Neutral,Agree,4,
+R01132,MED311,2024-25,2025-05-03,Agree,3,4,Agree,Strongly agree,4,
+R01133,MED311,2024-25,2025-05-07,Neutral,Agree,N/A,3,Agree,4,
+R01134,MED311,2024-25,2025-05-14,Strongly agree,Neutral,Strongly agree,Agree,Strongly agree,3,
+R01135,MED311,2024-25,2025-04-28,Agree,Agree,Agree,Agree,Agree,4,Lecturers were engaging and well prepared.
+R01136,MED311,2024-25,2025-05-05,Strongly agree,Agree,Agree,Agree,Neutral,4,
+R01137,MED311,2024-25,2025-05-07,Agree,Neutral,4,Disagree,Neutral,5,
+R01138,MED311,2024-25,2025-05-12,Neutral,Strongly agree,Neutral,Agree,Neutral,4,
+R01139,MED311,2024-25,2025-04-29,Agree,Agree,Agree,Strongly agree,Strongly disagree,4,The workload in this block was overwhelming.
+R01140,MED311,2024-25,2025-05-14,Agree,Neutral,Disagree,N/A,Strongly agree,3,The course felt respectful and safe to speak in.
+R01141,MED311,2024-25,2025-05-12,Agree,Neutral,Neutral,Agree,Neutral,5,
+R01142,MED311,2024-25,2025-04-30,Agree,N/A,N/A,2,Neutral,4,
+R01143,MED311,2024-25,2025-05-04,Agree,Neutral,Neutral,Neutral,Agree,4,
+R01144,MED311,2024-25,2025-05-10,5,Agree,Strongly agree,Strongly agree,Agree,4,Wellness supports were easy to access.
+R01145,MED311,2024-25,2025-05-10,Agree,Neutral,N/A,Agree,Neutral,3,Would like more detailed feedback on why answers were wrong.
+R01146,MED311,2024-25,2025-05-09,Neutral,Neutral,Neutral,4,Agree,4,
+R01147,MED311,2024-25,2025-05-07,Strongly agree,Disagree,Strongly agree,Neutral,5,4,
+R01148,MED311,2024-25,2025-04-25,Neutral,Agree,Strongly agree,Neutral,Strongly agree,4,
+R01149,MED311,2024-25,2025-05-05,Strongly agree,Agree,Neutral,Agree,4,5,
+R01150,MED311,2024-25,2025-04-27,Neutral,Agree,4,Agree,Strongly agree,2,Exam feedback arrived too late to help before the next block.
+R01151,MED311,2024-25,2025-05-06,Strongly agree,Agree,Neutral,Agree,Agree,3,
+R01152,MED311,2024-25,2025-04-26,Strongly agree,4,Agree,Strongly agree,Agree,5,
+R01153,MED311,2024-25,2025-05-06,Neutral,3,Disagree,5,Strongly agree,4,Some lectures were rushed and hard to follow.
+R01154,MED311,2024-25,2025-05-01,Agree,Strongly agree,Neutral,5,Agree,3,We waited over four weeks for marks and comments.
+R01155,MED311,2024-25,2025-05-05,Neutral,Agree,Neutral,Disagree,Strongly agree,5,Would like more detailed feedback on why answers were wrong.
+R01156,MED311,2024-25,2025-04-30,Neutral,Strongly agree,Agree,Strongly agree,3,5,
+R01157,MED311,2024-25,2025-04-27,Agree,3,4,N/A,Strongly agree,3,
+R01158,MED311,2024-25,2025-05-07,Neutral,2,Agree,Strongly agree,Agree,5,
+R01159,MED311,2024-25,2025-05-02,Disagree,Neutral,Neutral,Neutral,4,5,Feedback on practice questions was really useful.
+R01160,MED311,2024-25,2025-05-02,Neutral,Agree,Neutral,Neutral,Neutral,3,Small-group tutors explained difficult concepts clearly.
+R01161,MED311,2024-25,2025-05-08,Strongly agree,Agree,Strongly agree,Agree,Strongly agree,4,
+R01162,MED311,2024-25,2025-05-07,4,Neutral,N/A,Agree,Neutral,5,
+R01163,MED311,2024-25,2025-04-25,Neutral,Disagree,3,Agree,Neutral,4,
+R01164,MED311,2024-25,2025-05-07,Neutral,Agree,Agree,Neutral,Agree,4,We waited over four weeks for marks and comments.
+R01165,MED311,2024-25,2025-05-03,Agree,Neutral,Agree,Strongly agree,N/A,5,"Excellent teaching, best course so far."
+R01166,MED311,2024-25,2025-04-26,Agree,Neutral,Agree,4,Strongly agree,2,
+R01167,MED311,2024-25,2025-05-10,Strongly agree,Strongly agree,Agree,Agree,3,3,Exam feedback arrived too late to help before the next block.
+R01168,MED311,2024-25,2025-04-25,Neutral,Agree,Agree,Neutral,Neutral,5,
+R01169,MED311,2024-25,2025-05-14,Neutral,Disagree,Agree,Disagree,Disagree,4,
+R01170,MED311,2024-25,2025-05-05,Strongly agree,Disagree,Agree,Agree,Strongly agree,3,Some lectures were rushed and hard to follow.
+R01171,MED311,2024-25,2025-05-08,Agree,Neutral,Disagree,Neutral,Agree,5,Lecturers were engaging and well prepared.
+R01172,MED311,2024-25,2025-05-13,Neutral,Neutral,Strongly agree,Agree,Agree,4,Heavy reading load on top of clinical shifts.
+R01173,MED311,2024-25,2025-05-02,N/A,Neutral,N/A,Agree,Agree,4,
+R01174,MED311,2024-25,2025-05-07,Neutral,Agree,Neutral,Strongly agree,Agree,3,Some lectures were rushed and hard to follow.
+R01175,MED311,2024-25,2025-05-07,N/A,Agree,Agree,Agree,5,4,Feedback on practice questions was really useful.
+R01176,MED311,2024-25,2025-05-03,Agree,Strongly agree,Agree,5,Neutral,4,
+R01177,MED311,2024-25,2025-04-27,Neutral,Strongly agree,4,Strongly agree,Agree,3,Exam feedback arrived too late to help before the next block.
+R01178,MED311,2024-25,2025-04-30,Agree,4,Neutral,4,Strongly agree,4,Feedback on practice questions was really useful.
+R01179,MED311,2024-25,2025-04-25,Agree,3,Agree,Neutral,Strongly agree,4,
+R01180,MED311,2024-25,2025-05-01,Agree,4,Neutral,Agree,3,2,
+R01181,MED311,2024-25,2025-05-12,Strongly agree,Neutral,Agree,Neutral,Strongly agree,4,
+R01182,MED311,2024-25,2025-04-27,3,Strongly agree,Strongly agree,4,Neutral,2,Would like more detailed feedback on why answers were wrong.
+R01183,MED311,2024-25,2025-05-10,5,Disagree,Agree,Neutral,Strongly agree,3,
+R01184,MED311,2024-25,2025-05-02,Agree,Neutral,Agree,Agree,Agree,4,
+R01185,MED311,2024-25,2025-05-02,Neutral,Neutral,Neutral,Agree,Agree,5,
+R01186,MED311,2024-25,2025-05-06,Neutral,Agree,N/A,Agree,Neutral,4,
+R01187,MED311,2024-25,2025-05-02,Disagree,4,3,Agree,Agree,3,Would like more detailed feedback on why answers were wrong.
+R01188,MED311,2024-25,2025-04-29,Neutral,5,N/A,Neutral,Strongly agree,5,
+R01189,MED311,2024-25,2025-05-14,Agree,Strongly agree,Neutral,Agree,Agree,4,We waited over four weeks for marks and comments.
+R01190,MED311,2024-25,2025-05-07,Strongly agree,Neutral,3,Agree,Neutral,3,Wellness supports were easy to access.
+R01191,MED311,2024-25,2025-05-08,Neutral,Neutral,Neutral,N/A,4,4,
+R01192,MED311,2024-25,2025-04-25,Agree,Neutral,Agree,Neutral,Strongly agree,4,Would like more detailed feedback on why answers were wrong.
+R01193,MED311,2024-25,2025-05-08,Agree,Agree,Neutral,Agree,Strongly agree,3,
+R01194,MED311,2024-25,2025-05-03,Strongly agree,Neutral,N/A,Disagree,Neutral,3,Feedback on practice questions was really useful.
+R01195,MED311,2024-25,2025-05-09,Agree,Agree,Agree,Neutral,Neutral,4,Would like more detailed feedback on why answers were wrong.
+R01196,MED311,2024-25,2025-04-28,Neutral,Agree,5,Strongly agree,Agree,4,
+R01197,MED311,2024-25,2025-05-05,3,Agree,Neutral,Agree,Agree,5,
+R01198,MED311,2024-25,2025-05-05,Neutral,Neutral,Disagree,3,Neutral,4,
+R01199,MED311,2024-25,2025-05-13,Agree,Agree,Strongly agree,Neutral,5,4,"Excellent teaching, best course so far."
+R01200,MED311,2024-25,2025-05-05,Neutral,Agree,Strongly agree,Strongly agree,5,5,
+R01201,MED311,2024-25,2025-04-29,Strongly agree,Neutral,Agree,Neutral,Neutral,3,Would like more detailed feedback on why answers were wrong.
+R01202,MED311,2024-25,2025-05-09,Neutral,Agree,Agree,Neutral,Agree,4,Lecturers were engaging and well prepared.
+R01203,MED311,2024-25,2025-04-29,Strongly agree,Strongly agree,Strongly agree,4,Strongly agree,3,
+R01204,MED311,2024-25,2025-04-30,3,Agree,Neutral,Agree,Neutral,4,Lecturers were engaging and well prepared.
+R01205,MED311,2024-25,2025-04-25,Strongly agree,Strongly agree,Agree,4,2,4,
+R01206,MED321,2024-25,2025-04-25,Neutral,Disagree,Strongly agree,Agree,Strongly agree,3,
+R01207,MED321,2024-25,2025-05-10,Disagree,Neutral,Strongly agree,Strongly agree,Agree,3,
+R01208,MED321,2024-25,2025-04-29,Strongly agree,Disagree,Agree,Agree,Agree,3,
+R01209,MED321,2024-25,2025-04-26,Agree,Agree,Agree,3,Agree,4,Timetable changes were announced at short notice.
+R01210,MED321,2024-25,2025-04-29,Agree,4,Strongly agree,Agree,Strongly agree,3,
+R01211,MED321,2024-25,2025-05-09,Agree,4,Neutral,Neutral,Strongly agree,3,Feedback on practice questions was really useful.
+R01212,MED321,2024-25,2025-05-11,Neutral,Strongly agree,4,Neutral,4,4,Some lectures were rushed and hard to follow.
+R01213,MED321,2024-25,2025-05-13,Strongly agree,Neutral,Neutral,Neutral,3,4,
+R01214,MED321,2024-25,2025-04-30,Neutral,Strongly agree,Strongly agree,Agree,Strongly agree,3,Great preceptors who let us practise skills.
+R01215,MED321,2024-25,2025-05-04,Neutral,Strongly agree,Neutral,Agree,4,5,
+R01216,MED321,2024-25,2025-05-05,Neutral,Agree,4,Agree,Agree,3,
+R01217,MED321,2024-25,2025-04-29,4,Agree,Agree,Agree,Neutral,4,
+R01218,MED321,2024-25,2025-05-02,Strongly agree,Strongly agree,Neutral,Neutral,Agree,4,Exam schedule clashed with rotation shifts.
+R01219,MED321,2024-25,2025-04-28,Agree,Neutral,Neutral,Strongly agree,Agree,4,
+R01220,MED321,2024-25,2025-05-07,Agree,Neutral,Neutral,Strongly agree,Neutral,5,
+R01221,MED321,2024-25,2025-05-14,Strongly agree,Disagree,Neutral,Agree,Strongly agree,4,
+R01222,MED321,2024-25,2025-05-02,Agree,Agree,Strongly agree,Agree,Agree,4,
+R01223,MED321,2024-25,2025-05-12,4,Strongly agree,Agree,5,Neutral,4,Simulation sessions built my confidence.
+R01224,MED321,2024-25,2025-05-11,Strongly agree,Disagree,Strongly agree,Agree,Agree,4,
+R01225,MED321,2024-25,2025-04-28,Agree,Strongly agree,Neutral,Agree,Agree,5,
+R01226,MED321,2024-25,2025-04-26,Agree,3,Strongly agree,Agree,4,4,
+R01227,MED321,2024-25,2025-04-28,Agree,Agree,Agree,Agree,3,5,
+R01228,MED321,2024-25,2025-05-03,Agree,Agree,Agree,Strongly agree,Agree,4,
+R01229,MED321,2024-25,2025-04-30,Strongly agree,Disagree,Agree,N/A,Agree,5,
+R01230,MED321,2024-25,2025-05-11,Agree,Strongly agree,Disagree,Neutral,Agree,4,Exam schedule clashed with rotation shifts.
+R01231,MED321,2024-25,2025-05-09,Neutral,Agree,Agree,Agree,Disagree,4,Scheduling was clear and organised.
+R01232,MED321,2024-25,2025-05-10,N/A,5,Strongly agree,5,Agree,4,Simulation sessions built my confidence.
+R01233,MED321,2024-25,2025-04-28,Agree,Agree,Neutral,5,Strongly agree,4,
+R01234,MED321,2024-25,2025-04-25,Neutral,Neutral,Strongly agree,Strongly agree,3,4,Exam schedule clashed with rotation shifts.
+R01235,MED321,2024-25,2025-04-25,Agree,Agree,Strongly agree,Agree,4,5,Exam schedule clashed with rotation shifts.
+R01236,MED321,2024-25,2025-05-11,Agree,Agree,Agree,3,3,3,Timetable changes were announced at short notice.
+R01237,MED321,2024-25,2025-05-07,Neutral,Neutral,Agree,4,Agree,3,
+R01238,MED321,2024-25,2025-05-10,Agree,Agree,Strongly agree,Neutral,Neutral,4,
+R01239,MED321,2024-25,2025-05-05,Strongly agree,Strongly agree,Neutral,4,Strongly agree,4,
+R01240,MED321,2024-25,2025-04-30,Agree,Neutral,Strongly agree,Agree,Strongly agree,4,
+R01241,MED321,2024-25,2025-05-08,Agree,Agree,N/A,Strongly agree,4,4,Long hours affected my wellbeing and sleep.
+R01242,MED321,2024-25,2025-04-30,Strongly agree,Agree,Agree,3,Agree,5,Great preceptors who let us practise skills.
+R01243,MED321,2024-25,2025-04-29,Neutral,Agree,5,Agree,Neutral,5,
+R01244,MED321,2024-25,2025-05-07,Strongly agree,Agree,Agree,Agree,5,5,Exam schedule clashed with rotation shifts.
+R01245,MED321,2024-25,2025-05-05,5,3,Neutral,Agree,Agree,5,Not enough patient contact on some rotations.
+R01246,MED321,2024-25,2025-05-04,Strongly agree,Agree,Strongly agree,Strongly agree,Strongly agree,4,
+R01247,MED321,2024-25,2025-05-10,Agree,Neutral,Agree,Agree,Neutral,4,
+R01248,MED321,2024-25,2025-05-04,Agree,Strongly agree,3,Agree,Agree,4,More hands-on clinical exposure please.
+R01249,MED321,2024-25,2025-05-02,Strongly agree,Neutral,Disagree,Agree,Agree,4,
+R01250,MED321,2024-25,2025-04-25,Agree,Strongly agree,3,Strongly agree,Strongly agree,4,
+R01251,MED321,2024-25,2025-05-14,Agree,Agree,Strongly agree,Strongly agree,N/A,4,
+R01252,MED321,2024-25,2025-05-03,N/A,Agree,Agree,Strongly agree,Neutral,3,Exam schedule clashed with rotation shifts.
+R01253,MED321,2024-25,2025-04-29,Agree,Neutral,Neutral,Agree,5,5,Exam schedule clashed with rotation shifts.
+R01254,MED321,2024-25,2025-05-11,Agree,Neutral,3,Agree,Neutral,2,Not enough patient contact on some rotations.
+R01255,MED321,2024-25,2025-04-25,Neutral,Agree,Agree,Strongly agree,Strongly agree,5,
+R01256,MED321,2024-25,2025-05-07,Agree,Neutral,Disagree,Neutral,Agree,5,Scheduling was clear and organised.
+R01257,MED321,2024-25,2025-05-10,3,Agree,Agree,Agree,Neutral,4,
+R01258,MED321,2024-25,2025-05-04,Neutral,Agree,Disagree,Neutral,Strongly agree,4,Great preceptors who let us practise skills.
+R01259,MED321,2024-25,2025-05-08,5,4,Agree,Agree,Agree,3,
+R01260,MED321,2024-25,2025-04-29,Agree,5,Agree,Neutral,Neutral,5,Timetable changes were announced at short notice.
+R01261,MED321,2024-25,2025-05-01,5,Agree,Agree,Agree,5,5,Great preceptors who let us practise skills.
+R01262,MED321,2024-25,2025-05-09,Neutral,Neutral,Strongly agree,Strongly agree,4,4,Not enough patient contact on some rotations.
+R01263,MED321,2024-25,2025-05-10,4,Agree,Agree,Agree,Neutral,5,
+R01264,MED321,2024-25,2025-05-08,Strongly agree,Neutral,Disagree,Strongly agree,Agree,3,Not enough patient contact on some rotations.
+R01265,MED321,2024-25,2025-04-28,Neutral,Strongly agree,4,5,Agree,4,
+R01266,MED321,2024-25,2025-05-05,Neutral,Agree,Agree,Strongly agree,Strongly agree,3,
+R01267,MED321,2024-25,2025-05-06,Neutral,4,Neutral,Agree,Neutral,4,Timetable changes were announced at short notice.
+R01268,MED321,2024-25,2025-05-12,Agree,Neutral,Strongly agree,Agree,Neutral,5,More hands-on clinical exposure please.
+R01269,MED321,2024-25,2025-05-11,Neutral,Agree,Strongly agree,Agree,Neutral,4,
+R01270,MED321,2024-25,2025-04-29,Strongly agree,4,Agree,Strongly agree,5,5,
+R01271,MED321,2024-25,2025-05-06,Agree,Neutral,Strongly agree,Agree,Agree,5,Simulation sessions built my confidence.
+R01272,MED321,2024-25,2025-04-30,Agree,3,Neutral,Agree,Agree,3,
+R01273,MED321,2024-25,2025-05-12,Strongly agree,Strongly agree,Neutral,Strongly agree,Neutral,2,
+R01274,MED321,2024-25,2025-05-11,Agree,Agree,Disagree,4,4,4,
+R01275,MED321,2024-25,2025-04-25,Agree,Neutral,Agree,Strongly agree,Agree,4,
+R01276,MED321,2024-25,2025-05-12,Agree,Agree,Agree,Agree,Neutral,5,More hands-on clinical exposure please.
+R01277,MED321,2024-25,2025-04-27,Agree,Neutral,Neutral,Neutral,4,4,
+R01278,MED321,2024-25,2025-04-26,Strongly agree,4,Strongly agree,Agree,5,4,
+R01279,MED321,2024-25,2025-05-13,Agree,Neutral,Neutral,Agree,Agree,5,
+R01280,MED321,2024-25,2025-05-14,Agree,Agree,Agree,5,Agree,3,
+R01281,MED321,2024-25,2025-04-30,Neutral,Agree,Agree,Neutral,5,4,Timetable changes were announced at short notice.
+R01282,MED321,2024-25,2025-04-29,Neutral,Agree,Disagree,Strongly agree,N/A,3,
+R01283,MED321,2024-25,2025-05-06,3,Agree,Agree,Agree,Neutral,3,
+R01284,MED321,2024-25,2025-05-05,Strongly agree,3,Neutral,Agree,Agree,4,More hands-on clinical exposure please.
+R01285,MED321,2024-25,2025-04-27,Neutral,Agree,Agree,Neutral,4,5,
+R01286,MED321,2024-25,2025-05-02,Agree,Strongly agree,4,Agree,5,3,
+R01287,MED321,2024-25,2025-05-07,Strongly agree,Agree,Agree,Strongly agree,Strongly agree,2,
+R01288,MED321,2024-25,2025-05-01,Agree,Agree,Agree,Agree,3,3,Great preceptors who let us practise skills.
+R01289,MED321,2024-25,2025-04-30,4,Strongly agree,Agree,Neutral,Agree,4,Scheduling was clear and organised.
+R01290,MED321,2024-25,2025-05-05,Agree,Neutral,3,Agree,Agree,3,More hands-on clinical exposure please.
+R01291,MED401,2025-26,2025-12-22,Strongly agree,Neutral,Agree,Strongly agree,Neutral,5,Simulation sessions built my confidence.
+R01292,MED401,2025-26,2026-01-03,5,Neutral,Neutral,Agree,Agree,4,
+R01293,MED401,2025-26,2025-12-27,Agree,3,Neutral,Agree,Strongly agree,5,
+R01294,MED401,2025-26,2025-12-19,Strongly agree,Agree,Agree,Strongly agree,3,4,
+R01295,MED401,2025-26,2025-12-20,Strongly agree,Agree,Agree,Neutral,Disagree,5,
+R01296,MED401,2025-26,2025-12-15,Strongly agree,Strongly agree,Neutral,Agree,Agree,4,
+R01297,MED401,2025-26,2025-12-18,Agree,Strongly agree,Neutral,Agree,Strongly agree,5,Great preceptors who let us practise skills.
+R01298,MED401,2025-26,2025-12-25,4,Strongly agree,Agree,4,5,4,
+R01299,MED401,2025-26,2026-01-02,5,Neutral,Agree,Strongly agree,Strongly agree,4,
+R01300,MED401,2025-26,2026-01-02,Neutral,Agree,Disagree,Agree,Agree,4,Not enough patient contact on some rotations.
+R01301,MED401,2025-26,2025-12-30,Neutral,Agree,Agree,Strongly agree,Agree,4,More hands-on clinical exposure please.
+R01302,MED401,2025-26,2026-01-02,Agree,Agree,Neutral,2,3,4,
+R01303,MED401,2025-26,2026-01-03,5,3,Disagree,Strongly agree,Agree,3,
+R01304,MED401,2025-26,2026-01-02,Strongly agree,3,Agree,Strongly agree,3,4,
+R01305,MED401,2025-26,2025-12-30,3,Agree,N/A,Neutral,Neutral,4,Not enough patient contact on some rotations.
+R01306,MED401,2025-26,2025-12-31,Strongly agree,Strongly agree,Neutral,Agree,Agree,4,Simulation sessions built my confidence.
+R01307,MED401,2025-26,2025-12-26,Agree,Agree,Neutral,Strongly agree,5,3,
+R01308,MED401,2025-26,2026-01-01,Agree,Strongly agree,Neutral,4,Strongly agree,5,More hands-on clinical exposure please.
+R01309,MED401,2025-26,2025-12-27,Agree,Agree,4,Neutral,4,4,More hands-on clinical exposure please.
+R01310,MED401,2025-26,2025-12-30,Neutral,3,Disagree,N/A,N/A,5,Long hours affected my wellbeing and sleep.
+R01311,MED401,2025-26,2026-01-02,Agree,Strongly agree,Neutral,Agree,Neutral,5,
+R01312,MED401,2025-26,2025-12-15,Agree,5,Neutral,Agree,Agree,4,
+R01313,MED401,2025-26,2025-12-27,Neutral,Agree,Agree,Agree,5,4,
+R01314,MED401,2025-26,2025-12-20,Agree,4,4,Agree,Agree,4,Wellness supports were easy to access.
+R01315,MED401,2025-26,2025-12-16,Strongly agree,3,Neutral,Strongly agree,Agree,5,Felt burnt out by the end of the rotation.
+R01316,MED401,2025-26,2025-12-24,Strongly agree,Agree,Agree,N/A,Agree,5,
+R01317,MED401,2025-26,2026-01-03,Neutral,Agree,3,Agree,Agree,4,
+R01318,MED401,2025-26,2025-12-22,Strongly agree,Agree,Strongly agree,5,Agree,3,
+R01319,MED401,2025-26,2025-12-15,Neutral,Neutral,Strongly disagree,Agree,Agree,4,Great preceptors who let us practise skills.
+R01320,MED401,2025-26,2026-01-03,Neutral,Strongly agree,4,Neutral,3,2,
+R01321,MED401,2025-26,2025-12-27,Strongly agree,Agree,2,Strongly agree,4,3,
+R01322,MED401,2025-26,2026-01-03,Strongly agree,Strongly agree,5,Strongly agree,Neutral,4,
+R01323,MED401,2025-26,2025-12-27,Neutral,Neutral,Disagree,Strongly agree,Agree,4,Simulation sessions built my confidence.
+R01324,MED401,2025-26,2026-01-03,Strongly agree,Disagree,Neutral,Agree,Agree,5,
+R01325,MED401,2025-26,2025-12-26,5,3,4,Agree,Neutral,4,
+R01326,MED401,2025-26,2025-12-28,Disagree,Agree,Agree,4,Strongly agree,4,
+R01327,MED401,2025-26,2025-12-23,3,Neutral,4,Agree,Agree,5,Felt burnt out by the end of the rotation.
+R01328,MED401,2025-26,2025-12-16,Agree,4,Strongly agree,Strongly agree,Agree,5,
+R01329,MED401,2025-26,2025-12-22,Neutral,Agree,Neutral,Agree,Disagree,4,Wellness supports were easy to access.
+R01330,MED401,2025-26,2025-12-19,Agree,Neutral,Strongly agree,Strongly agree,5,5,
+R01331,MED401,2025-26,2025-12-23,Strongly agree,Neutral,Agree,4,Agree,3,Wellness supports were easy to access.
+R01332,MED401,2025-26,2025-12-15,Agree,Agree,4,4,Strongly agree,5,
+R01333,MED401,2025-26,2025-12-27,Agree,Agree,Agree,Agree,Agree,4,Long hours affected my wellbeing and sleep.
+R01334,MED401,2025-26,2025-12-17,Agree,5,N/A,Neutral,Strongly agree,2,Simulation sessions built my confidence.
+R01335,MED401,2025-26,2026-01-01,Agree,Strongly agree,Neutral,Neutral,Neutral,5,More hands-on clinical exposure please.
+R01336,MED401,2025-26,2025-12-27,Strongly agree,Agree,Neutral,Strongly agree,Agree,3,I learned a lot about cultural safety and humility.
+R01337,MED401,2025-26,2026-01-01,Strongly agree,Neutral,Neutral,Agree,4,3,Felt burnt out by the end of the rotation.
+R01338,MED401,2025-26,2025-12-27,Neutral,4,Neutral,Agree,5,4,
+R01339,MED401,2025-26,2025-12-19,Strongly agree,5,Neutral,5,Strongly agree,4,
+R01340,MED401,2025-26,2026-01-03,Strongly agree,Agree,3,Agree,Agree,3,
+R01341,MED401,2025-26,2025-12-15,Agree,Disagree,Agree,4,Agree,4,
+R01342,MED401,2025-26,2025-12-30,Strongly agree,Agree,Neutral,4,Neutral,4,
+R01343,MED401,2025-26,2025-12-22,N/A,4,3,Agree,Agree,4,Great preceptors who let us practise skills.
+R01344,MED401,2025-26,2025-12-22,Agree,Strongly agree,3,5,Disagree,4,
+R01345,MED401,2025-26,2025-12-19,Neutral,4,Agree,3,Strongly agree,4,Not enough patient contact on some rotations.

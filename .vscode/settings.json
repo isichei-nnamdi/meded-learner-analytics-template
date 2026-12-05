@@ -1,0 +1,6 @@
+{
+  // The SQL in this project is DuckDB / BigQuery, not SQL Server (T-SQL).
+  // Turn off the SQL Server extension's error checking so valid DuckDB SQL is not underlined in red.
+  "mssql.intelliSense.enableErrorChecking": false,
+  "mssql.intelliSense.enableSqlAuthenticationProvider": false
+}

@@ -1,0 +1,23 @@
+-- ============================================================================
+-- YOUR TASK 5b (cloud, optional) — a BigQuery stored procedure (GoogleSQL dialect).
+--
+-- Write a procedure that:
+--   1. takes one argument, target FLOAT64
+--   2. rebuilds `PROJECT_ID.DATASET.mart_assessment_pass_rates` from the fact and dimension
+--      tables you uploaded (same logic as mart 1 in sql/marts/05_marts.sql)
+--   3. returns the assessments whose first-attempt pass rate is below target
+--
+-- Keep the words PROJECT_ID and DATASET: src/load_to_bigquery.py replaces them with your values.
+-- Translation hints (DuckDB -> BigQuery):
+--   count(*) FILTER (WHERE c)    ->  COUNTIF(c)
+--   bool_or(x) FILTER (WHERE c)  ->  LOGICAL_OR(IF(c, x, NULL))
+--   x::INT                       ->  CAST(x AS INT64)
+--   schema.table                 ->  `project.dataset.table`
+-- ============================================================================
+
+-- CREATE OR REPLACE PROCEDURE `PROJECT_ID.DATASET.sp_refresh_pass_rates`(target FLOAT64)
+-- BEGIN
+--   ...
+-- END;
+
+-- Then:  CALL `PROJECT_ID.DATASET.sp_refresh_pass_rates`(0.85);

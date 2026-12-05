@@ -1,0 +1,4 @@
+# Only needed for Task 5 (publishing the warehouse to BigQuery)
+-r requirements.txt
+google-cloud-bigquery[pandas]>=3.0
+pyarrow>=14.0

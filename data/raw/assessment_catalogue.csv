@@ -1,0 +1,15 @@
+assessment_id,course_code,course_name,program_year,term,assessment_type,pass_mark,competency_domain,weight_in_course
+Y1-MED101-MCQ1,MED101,Foundations of Medicine,1,Fall,MCQ,60,Medical Expert,0.4
+Y1-MED101-MCQ2,MED101,Foundations of Medicine,1,Winter,MCQ,60,Medical Expert,0.6
+Y1-MED111-OSCE,MED111,Clinical Skills I,1,Winter,OSCE,65,Communicator,1.0
+Y2-MED201-MCQ1,MED201,Systems Pathophysiology,2,Fall,MCQ,60,Medical Expert,0.5
+Y2-MED201-MCQ2,MED201,Systems Pathophysiology,2,Winter,MCQ,60,Medical Expert,0.5
+Y2-MED211-OSCE,MED211,Clinical Skills II,2,Winter,OSCE,65,Communicator,1.0
+Y2-MED221-ESSAY,MED221,Indigenous Health and Cultural Safety,2,Fall,Written,60,Health Advocate,1.0
+Y3-MED301-WBA1,MED301,Core Clerkship,3,Fall,WBA,70,Professional,0.5
+Y3-MED301-WBA2,MED301,Core Clerkship,3,Winter,WBA,70,Professional,0.5
+Y3-MED311-MCQ,MED311,Clinical Reasoning,3,Winter,MCQ,60,Medical Expert,1.0
+Y3-MED321-OSCE,MED321,Clinical Skills III,3,Winter,OSCE,65,Collaborator,1.0
+Y4-MED401-WBA,MED401,Advanced Clerkship,4,Fall,WBA,70,Leader,1.0
+Y4-MED411-PT,MED411,Licensing Preparation,4,Fall,MCQ,60,Scholar,0.5
+Y4-MED411-OSCE,MED411,Licensing Preparation,4,Winter,OSCE,65,Communicator,0.5

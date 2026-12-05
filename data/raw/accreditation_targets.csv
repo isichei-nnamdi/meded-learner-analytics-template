@@ -1,0 +1,7 @@
+metric_code,metric_description,comparison,target,standard_reference
+FIRST_ATTEMPT_PASS_RATE,First-attempt pass rate per assessment,>=,0.85,Std 9.4 Assessment system
+FINAL_PASS_RATE,Pass rate after remediation per assessment,>=,0.95,Std 9.4 Assessment system
+OSCE_CAMPUS_GAP,Largest gap in mean OSCE score between campuses (percentage points),<=,3.0,Std 8.7 Comparability across sites
+EVAL_RESPONSE_RATE,Course evaluation response rate,>=,0.6,Std 8.5 Use of learner evaluation data
+FEEDBACK_TIMELY_MEAN,Mean agreement that feedback was timely (1-5),>=,3.5,Std 9.7 Timely formative feedback
+ATTRITION_RATE,Share of learners in a cohort who withdrew,<=,0.05,Std 11.1 Academic advising
